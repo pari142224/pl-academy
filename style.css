@@ -735,3 +735,103 @@ footer > a:last-child {
         gap: 12px;
     }
 }
+
+/* TRAINING CONDUCTED SECTION */
+
+.training-section {
+  padding: 75px 6%;
+  background: #f7faf7;
+  text-align: center;
+}
+
+.training-section .section-heading {
+  max-width: 750px;
+  margin: 0 auto 40px;
+}
+
+.training-section .section-tag {
+  color: #198b42;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.training-section h2 {
+  font-size: 34px;
+  color: #123b20;
+  margin: 12px 0;
+}
+
+.training-section .section-heading p {
+  color: #555;
+  line-height: 1.7;
+}
+
+.training-grid {
+  max-width: 1050px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.training-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.09);
+  border: 1px solid #e5eee6;
+  transition: transform 0.3s ease;
+}
+
+.training-card:hover {
+  transform: translateY(-5px);
+}
+
+.training-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.training-content {
+  padding: 22px;
+}
+
+.training-content h3 {
+  color: #174d28;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.training-content p {
+  color: #555;
+  line-height: 1.6;
+  margin: 5px 0;
+}
+
+.training-label {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 7px 16px;
+  border-radius: 20px;
+  background: #e7f5e9;
+  color: #17632e;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .training-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .training-section {
+    padding: 50px 5%;
+  }
+
+  .training-section h2 {
+    font-size: 27px;
+  }
+}
