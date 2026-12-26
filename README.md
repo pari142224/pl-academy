@@ -24,3 +24,7 @@ The enquiry form opens WhatsApp with the visitor's details and message. The visi
 - This is a static GitHub Pages website; it does not include a shopping cart or payment processing.
 - Add your actual product details and links when you are ready.
 - The contact email is configured for later use; the current form uses WhatsApp.
+
+
+## WhatsApp QR code
+The supplied WhatsApp QR code is displayed in the Contact section and links to your WhatsApp contact. Add your phone number in `config.js` if you want the enquiry form to open a pre-filled message.

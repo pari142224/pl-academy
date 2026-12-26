@@ -22,7 +22,8 @@ document.getElementById("contactForm").addEventListener("submit", event => {
   const config = window.PL_ACADEMY_CONFIG || {};
   const number = (config.whatsappNumber || "").replace(/\D/g, "");
   if (!number || number.includes("XXXXXXXXXX")) {
-    alert("Please add your WhatsApp number in config.js before publishing the website.");
+    alert("Use the WhatsApp QR code or Connect on WhatsApp link in the contact section. Add your full WhatsApp number in config.js if you want pre-filled enquiry messages.");
+    window.open("https://wa.me/qr/ZJ36GNMPQX6MO1?s=t", "_blank", "noopener,noreferrer");
     return;
   }
   const data = new FormData(event.currentTarget);
