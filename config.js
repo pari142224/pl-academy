@@ -3,5 +3,5 @@
 // WhatsApp number must include country code, without +, spaces or hyphens.
 window.PL_ACADEMY_CONFIG = {
   whatsappNumber: "91XXXXXXXXXX",
-  contactEmail: "your-email@example.com"
+  contactEmail: "dr.valuer@yahoo.com"
 };
