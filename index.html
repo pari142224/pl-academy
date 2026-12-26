@@ -5,28 +5,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>PL Academy | AI, Finance & Property Valuation</title>
+<title>PL Academy | Property Valuation, AI and Finance</title>
 
-<meta name="description" content="PL Academy provides professional training in AI, property valuation, finance, data analytics, ESG and sustainability.">
-<meta name="keywords" content="PL Academy, Property Valuation, AI Finance, Data Analytics, ESG, Valuation Training">
-<meta name="author" content="PL Academy">
-
-<meta name="theme-color" content="#123b20">
+<meta name="description" content="PL Academy offers professional learning in property valuation, AI, finance, data analytics, ESG and sustainability.">
 
 <style>
-
-/* =========================
-   GENERAL SETTINGS
-========================= */
-
 :root {
   --green: #174d28;
-  --dark-green: #10351b;
-  --light-green: #76c84b;
-  --soft-green: #eef7ed;
-  --white: #ffffff;
-  --text: #26332a;
-  --grey: #66716a;
+  --dark: #10351b;
+  --light: #79cb50;
+  --bg: #f5faf4;
+  --text: #26352a;
 }
 
 * {
@@ -41,24 +30,18 @@ html {
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: #ffffff;
+  font-family: Arial, sans-serif;
   color: var(--text);
   line-height: 1.6;
 }
 
 a {
   text-decoration: none;
-  color: inherit;
-}
-
-img {
-  max-width: 100%;
 }
 
 .container {
   width: 90%;
-  max-width: 1180px;
+  max-width: 1150px;
   margin: auto;
 }
 
@@ -66,44 +49,42 @@ section {
   padding: 75px 0;
 }
 
-.section-title {
+.section-heading {
   text-align: center;
-  margin-bottom: 42px;
+  margin-bottom: 40px;
 }
 
-.section-title span {
-  color: #26934b;
+.section-heading span {
+  color: #249047;
   font-size: 13px;
   font-weight: bold;
   letter-spacing: 2px;
 }
 
-.section-title h2 {
-  font-size: 35px;
+.section-heading h2 {
   color: var(--green);
+  font-size: 35px;
   margin: 10px 0;
 }
 
-.section-title p {
-  color: var(--grey);
-  max-width: 720px;
+.section-heading p {
+  max-width: 700px;
   margin: auto;
+  color: #66716a;
 }
 
-/* =========================
-   NAVIGATION
-========================= */
+/* NAVIGATION */
 
 header {
   background: white;
   position: sticky;
   top: 0;
   z-index: 1000;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
 }
 
 .navbar {
-  min-height: 76px;
+  min-height: 75px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -113,97 +94,81 @@ header {
   display: flex;
   align-items: center;
   gap: 10px;
+  color: var(--green);
   font-size: 23px;
   font-weight: bold;
-  color: var(--green);
 }
 
-.logo-mark {
-  width: 43px;
-  height: 43px;
-  border-radius: 12px;
+.logo-icon {
   background: var(--green);
   color: white;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 21px;
-  font-weight: bold;
+  padding: 7px 11px;
+  border-radius: 9px;
 }
 
 .nav-links {
   display: flex;
-  align-items: center;
-  gap: 30px;
+  gap: 25px;
   list-style: none;
+  align-items: center;
 }
 
 .nav-links a {
-  font-size: 16px;
+  color: #17251b;
+  font-size: 15px;
   font-weight: bold;
-  transition: 0.3s;
 }
 
-.nav-links a:hover,
-.nav-links a.active {
+.nav-links a:hover {
   color: #29934a;
 }
 
 .menu-toggle {
   display: none;
-  border: none;
-  background: transparent;
   font-size: 27px;
+  border: none;
+  background: none;
   cursor: pointer;
   color: var(--green);
 }
 
-/* =========================
-   HOME / HERO
-========================= */
+/* HOME */
 
 .hero {
-  background: linear-gradient(120deg, #10351b, #247b35);
+  background: linear-gradient(120deg, #10351b, #27853a);
   color: white;
-  padding: 100px 0;
-  overflow: hidden;
+  padding: 110px 0;
 }
 
 .hero-content {
   max-width: 850px;
 }
 
-.hero-tag {
+.hero-label {
   display: inline-block;
-  background: rgba(255,255,255,0.14);
-  padding: 8px 17px;
+  padding: 8px 18px;
+  background: rgba(255,255,255,.15);
   border-radius: 30px;
+  margin-bottom: 22px;
   font-size: 13px;
   font-weight: bold;
-  margin-bottom: 22px;
 }
 
 .hero h1 {
-  font-size: clamp(36px, 5vw, 60px);
-  line-height: 1.13;
-  margin-bottom: 22px;
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.15;
+  margin-bottom: 20px;
 }
 
 .hero h1 span {
-  color: #a6ed72;
+  color: #a7ec77;
 }
 
 .hero p {
-  max-width: 690px;
   font-size: 18px;
-  color: #e4f4e5;
-  margin-bottom: 30px;
-}
-
-.hero-buttons {
-  display: flex;
-  gap: 15px;
-  flex-wrap: wrap;
+  max-width: 720px;
+  color: #e6f3e7;
+  margin-bottom: 28px;
 }
 
 .btn {
@@ -211,41 +176,30 @@ header {
   padding: 13px 25px;
   border-radius: 7px;
   font-weight: bold;
-  transition: 0.3s;
-  cursor: pointer;
+  transition: .3s;
 }
 
-.btn-green {
-  background: #83d34e;
+.btn-primary {
+  background: var(--light);
   color: #123b20;
 }
 
-.btn-green:hover {
-  background: #a0e775;
+.btn-primary:hover {
+  background: white;
 }
 
 .btn-outline {
-  border: 2px solid white;
   color: white;
+  border: 2px solid white;
+  margin-left: 10px;
 }
 
-.btn-outline:hover {
-  background: white;
-  color: var(--green);
-}
-
-/* =========================
-   INTRODUCTION
-========================= */
-
-.intro {
-  background: white;
-}
+/* INTRODUCTION */
 
 .intro-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 45px;
+  gap: 40px;
   align-items: center;
 }
 
@@ -256,105 +210,81 @@ header {
 }
 
 .intro p {
-  color: var(--grey);
+  color: #66716a;
   margin-bottom: 15px;
 }
 
-.intro-panel {
-  background: var(--soft-green);
-  padding: 35px;
-  border-radius: 16px;
-  border-left: 5px solid #68b94c;
+.intro-box {
+  background: #edf7eb;
+  padding: 32px;
+  border-left: 5px solid #6dbb4b;
+  border-radius: 12px;
 }
 
-.intro-panel h3 {
+.intro-box h3 {
   color: var(--green);
   margin-bottom: 15px;
 }
 
-.intro-panel ul {
+.intro-box ul {
   padding-left: 20px;
 }
 
-.intro-panel li {
-  margin-bottom: 10px;
+.intro-box li {
+  margin-bottom: 9px;
 }
 
-/* =========================
-   CATEGORIES
-========================= */
+/* CATEGORIES */
 
 .categories {
-  background: #f6faf6;
+  background: var(--bg);
 }
 
-.category-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 23px;
-}
-
-.category-card {
-  background: white;
-  padding: 30px 24px;
-  border-radius: 13px;
-  border: 1px solid #e5eee5;
-  transition: 0.3s;
-}
-
-.category-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-}
-
-.category-icon {
-  width: 53px;
-  height: 53px;
-  background: #e9f5e8;
-  color: var(--green);
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 26px;
-  margin-bottom: 18px;
-}
-
-.category-card h3 {
-  color: var(--green);
-  margin-bottom: 10px;
-}
-
-.category-card p {
-  color: var(--grey);
-  font-size: 14px;
-}
-
-/* =========================
-   TOOLS
-========================= */
-
-.tools {
-  background: white;
-}
-
-.tools-grid {
+.card-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 22px;
 }
 
-.tool-card {
-  border: 1px solid #e3eae3;
-  border-radius: 12px;
-  padding: 28px;
-  background: #fff;
-  transition: 0.3s;
+.card {
+  background: white;
+  padding: 27px;
+  border-radius: 13px;
+  border: 1px solid #e5eee5;
+  transition: .3s;
 }
 
-.tool-card:hover {
-  border-color: #6bb84c;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0,0,0,.08);
+}
+
+.card-icon {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: var(--green);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #66716a;
+  font-size: 14px;
+}
+
+/* TOOLS */
+
+.tools {
+  background: white;
+}
+
+.tool-card {
+  border: 1px solid #e2eae2;
+  border-radius: 12px;
+  padding: 27px;
+  background: white;
 }
 
 .tool-card h3 {
@@ -363,23 +293,20 @@ header {
 }
 
 .tool-card p {
-  color: var(--grey);
+  color: #66716a;
+  margin-bottom: 15px;
   font-size: 14px;
-  margin-bottom: 18px;
 }
 
-.tool-link {
-  color: #248a42;
+.tool-card a {
+  color: #258b42;
   font-weight: bold;
-  font-size: 14px;
 }
 
-/* =========================
-   TRAINING CONDUCTED
-========================= */
+/* TRAINING */
 
 .training-section {
-  background: #f1f8f0;
+  background: #f0f8ef;
 }
 
 .training-grid {
@@ -394,9 +321,9 @@ header {
   background: white;
   border-radius: 16px;
   overflow: hidden;
-  border: 1px solid #e1eae1;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.07);
-  transition: transform 0.3s;
+  border: 1px solid #dfe9df;
+  box-shadow: 0 5px 20px rgba(0,0,0,.07);
+  transition: .3s;
 }
 
 .training-card:hover {
@@ -404,162 +331,144 @@ header {
 }
 
 .training-card img {
+  display: block;
   width: 100%;
   height: auto;
-  display: block;
   background: #eee;
 }
 
 .training-content {
-  padding: 24px;
+  padding: 23px;
 }
 
 .training-content h3 {
-  font-size: 21px;
   color: var(--green);
+  font-size: 21px;
   margin-bottom: 10px;
 }
 
 .training-content p {
-  color: var(--grey);
+  color: #66716a;
   margin-bottom: 5px;
 }
 
 .training-label {
   display: inline-block;
-  margin-top: 15px;
-  padding: 7px 15px;
-  background: #e5f4e5;
+  background: #e7f5e7;
   color: #17632e;
+  padding: 7px 15px;
   border-radius: 25px;
   font-size: 12px;
   font-weight: bold;
+  margin-top: 13px;
 }
 
-/* =========================
-   ABOUT
-========================= */
-
-.about {
-  background: white;
-}
+/* ABOUT */
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr 1.4fr;
-  gap: 45px;
+  grid-template-columns: .8fr 1.5fr;
+  gap: 40px;
   align-items: center;
 }
 
-.about-box {
-  background: linear-gradient(145deg, #174d28, #278b3e);
-  padding: 40px 30px;
-  border-radius: 16px;
+.about-profile {
+  background: linear-gradient(140deg, #174d28, #278b3e);
+  padding: 40px 25px;
   color: white;
   text-align: center;
+  border-radius: 15px;
 }
 
-.about-box .initials {
+.profile-circle {
   width: 100px;
   height: 100px;
-  border: 3px solid #a4e77c;
+  border: 3px solid #a7ec77;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
+  margin: 0 auto 20px;
   font-size: 32px;
   font-weight: bold;
-  margin: 0 auto 20px;
-}
-
-.about-box h3 {
-  margin-bottom: 8px;
 }
 
 .about-text h2 {
   color: var(--green);
-  font-size: 32px;
-  margin-bottom: 18px;
+  font-size: 31px;
+  margin-bottom: 15px;
 }
 
 .about-text p {
-  color: var(--grey);
-  margin-bottom: 14px;
+  color: #66716a;
+  margin-bottom: 13px;
 }
 
-.about-points {
-  margin-top: 20px;
+.about-skills {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 10px;
+  margin-top: 20px;
 }
 
-.about-points div {
-  background: var(--soft-green);
-  padding: 13px;
-  border-radius: 8px;
+.about-skills div {
+  padding: 12px;
+  background: #edf7eb;
   color: var(--green);
-  font-size: 14px;
+  border-radius: 8px;
   font-weight: bold;
+  font-size: 14px;
 }
 
-/* =========================
-   CONTACT
-========================= */
+/* CONTACT */
 
 .contact {
-  background: #f6faf6;
+  background: var(--bg);
 }
 
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 35px;
+  gap: 25px;
 }
 
-.contact-info,
-.contact-form {
+.contact-box {
   background: white;
-  border-radius: 14px;
-  padding: 32px;
-  border: 1px solid #e6eee6;
+  padding: 30px;
+  border-radius: 13px;
+  border: 1px solid #e5eee5;
 }
 
-.contact-info h3,
-.contact-form h3 {
+.contact-box h3 {
   color: var(--green);
   margin-bottom: 18px;
 }
 
-.contact-info p {
-  margin-bottom: 15px;
-  color: var(--grey);
+.contact-box p {
+  color: #66716a;
+  margin-bottom: 13px;
 }
 
 .contact-form input,
 .contact-form textarea {
   width: 100%;
   padding: 13px;
-  margin-bottom: 14px;
+  margin-bottom: 13px;
   border: 1px solid #dce5dc;
   border-radius: 7px;
-  font-family: inherit;
-  font-size: 15px;
+  font: inherit;
 }
 
 .contact-form textarea {
   min-height: 120px;
-  resize: vertical;
 }
 
 .contact-form button {
   border: none;
-  font-size: 15px;
+  cursor: pointer;
 }
 
-/* =========================
-   FOOTER
-========================= */
+/* FOOTER */
 
 footer {
   background: #10351b;
@@ -571,19 +480,14 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 20px;
   flex-wrap: wrap;
-}
-
-footer p {
-  color: #d5e5d5;
-  font-size: 14px;
+  gap: 20px;
 }
 
 .footer-links {
   display: flex;
-  gap: 20px;
   flex-wrap: wrap;
+  gap: 18px;
 }
 
 .footer-links a {
@@ -592,30 +496,31 @@ footer p {
 }
 
 .footer-links a:hover {
-  color: #a6ed72;
+  color: #a7ec77;
 }
 
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
+footer p {
+  font-size: 13px;
+  color: #d5e5d5;
+}
 
-@media (max-width: 900px) {
+/* MOBILE RESPONSIVE */
 
+@media(max-width: 900px) {
   .nav-links {
-    gap: 16px;
+    gap: 13px;
   }
 
   .nav-links a {
-    font-size: 14px;
+    font-size: 13px;
   }
 
-  .category-grid,
-  .tools-grid {
+  .card-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 700px) {
+@media(max-width: 700px) {
 
   .navbar {
     min-height: 68px;
@@ -632,11 +537,10 @@ footer p {
     left: 0;
     right: 0;
     background: white;
-    padding: 20px 5%;
-    box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+    padding: 22px 5%;
     flex-direction: column;
     align-items: flex-start;
-    gap: 18px;
+    box-shadow: 0 8px 15px rgba(0,0,0,.08);
   }
 
   .nav-links.show {
@@ -644,7 +548,7 @@ footer p {
   }
 
   .hero {
-    padding: 70px 0;
+    padding: 75px 0;
   }
 
   .hero p {
@@ -655,7 +559,7 @@ footer p {
     padding: 55px 0;
   }
 
-  .section-title h2 {
+  .section-heading h2 {
     font-size: 28px;
   }
 
@@ -665,13 +569,12 @@ footer p {
     grid-template-columns: 1fr;
   }
 
-  .category-grid,
-  .tools-grid,
+  .card-grid,
   .training-grid {
     grid-template-columns: 1fr;
   }
 
-  .about-points {
+  .about-skills {
     grid-template-columns: 1fr;
   }
 
@@ -680,6 +583,10 @@ footer p {
     text-align: center;
   }
 
+  .btn-outline {
+    margin-left: 0;
+    margin-top: 10px;
+  }
 }
 
 </style>
@@ -687,105 +594,71 @@ footer p {
 
 <body>
 
-<!-- =========================
-     HEADER AND MENU
-========================= -->
+<!-- HEADER -->
 
 <header>
   <div class="container navbar">
 
     <a href="#home" class="logo">
-      <span class="logo-mark">PL</span>
-      <span>PL ACADEMY</span>
+      <span class="logo-icon">PL</span>
+      PL ACADEMY
     </a>
 
     <button class="menu-toggle"
       id="menuToggle"
-      aria-label="Open navigation"
-      aria-expanded="false">
-      ☰
-    </button>
+      aria-label="Toggle navigation"
+      aria-expanded="false">☰</button>
 
     <ul class="nav-links" id="navLinks">
-
       <li><a href="#home">Home</a></li>
-
       <li><a href="#categories">Categories</a></li>
-
       <li><a href="#tools">Tools</a></li>
-
-      <li><a href="#training-conducted">
-        Training Conducted
-      </a></li>
-
+      <li><a href="#training-conducted">Training Conducted</a></li>
       <li><a href="#about">About</a></li>
-
       <li><a href="#contact">Contact</a></li>
-
     </ul>
 
   </div>
 </header>
 
-
-<!-- =========================
-     HOME
-========================= -->
+<!-- HOME -->
 
 <section class="hero" id="home">
+  <div class="container hero-content">
 
-  <div class="container">
+    <span class="hero-label">
+      LEARNING | ANALYTICS | PROFESSIONAL TRAINING
+    </span>
 
-    <div class="hero-content">
+    <h1>
+      Welcome to <span>PL Academy</span><br>
+      Learn, Analyse and Create Value
+    </h1>
 
-      <span class="hero-tag">
-        LEARNING | ANALYTICS | PROFESSIONAL TRAINING
-      </span>
+    <p>
+      Professional learning in Property Valuation,
+      Artificial Intelligence, Finance, Data Analytics,
+      Environmental Engineering and Sustainability.
+    </p>
 
-      <h1>
-        Welcome to <span>PL Academy</span>
-        <br>
-        Learn, Analyse and Create Value
-      </h1>
+    <a href="#categories" class="btn btn-primary">
+      Explore Categories
+    </a>
 
-      <p>
-        Professional learning in Property Valuation,
-        Artificial Intelligence, Finance, Data Analytics,
-        Environmental Engineering and Sustainability.
-      </p>
-
-      <div class="hero-buttons">
-
-        <a href="#categories" class="btn btn-green">
-          Explore Categories
-        </a>
-
-        <a href="#training-conducted" class="btn btn-outline">
-          View Training
-        </a>
-
-      </div>
-
-    </div>
+    <a href="#training-conducted" class="btn btn-outline">
+      View Training
+    </a>
 
   </div>
-
 </section>
 
-
-<!-- =========================
-     INTRODUCTION
-========================= -->
+<!-- INTRODUCTION -->
 
 <section class="intro">
-
   <div class="container intro-grid">
 
     <div>
-
-      <h2>
-        Practical Knowledge for Professional Growth
-      </h2>
+      <h2>Practical Knowledge for Professional Growth</h2>
 
       <p>
         PL Academy provides learning resources, professional
@@ -800,16 +673,13 @@ footer p {
         environmental sustainability.
       </p>
 
-      <a href="#about" class="btn btn-green">
+      <a href="#about" class="btn btn-primary">
         Know More
       </a>
-
     </div>
 
-    <div class="intro-panel">
-
+    <div class="intro-box">
       <h3>Our Learning Areas</h3>
-
       <ul>
         <li>Property Valuation and Financial Modelling</li>
         <li>Artificial Intelligence and Machine Learning</li>
@@ -818,231 +688,159 @@ footer p {
         <li>Professional Workshops and Training</li>
         <li>Practical Calculators and Learning Resources</li>
       </ul>
-
     </div>
 
   </div>
-
 </section>
 
-
-<!-- =========================
-     CATEGORIES
-========================= -->
+<!-- CATEGORIES -->
 
 <section class="categories" id="categories">
-
   <div class="container">
 
-    <div class="section-title">
-
+    <div class="section-heading">
       <span>EXPLORE OUR LEARNING AREAS</span>
-
       <h2>Categories</h2>
-
       <p>
         Explore professional subjects and practical
         learning resources offered by PL Academy.
       </p>
-
     </div>
 
-    <div class="category-grid">
+    <div class="card-grid">
 
-      <div class="category-card">
-
-        <div class="category-icon">🏢</div>
-
+      <div class="card">
+        <div class="card-icon">🏢</div>
         <h3>Property Valuation</h3>
-
         <p>
           Land and building valuation, valuation methods,
           market analysis, DCF and financial modelling.
         </p>
-
       </div>
 
-      <div class="category-card">
-
-        <div class="category-icon">🤖</div>
-
+      <div class="card">
+        <div class="card-icon">🤖</div>
         <h3>Artificial Intelligence</h3>
-
         <p>
           AI, machine learning, predictive modelling,
           automation and practical AI applications.
         </p>
-
       </div>
 
-      <div class="category-card">
-
-        <div class="category-icon">📊</div>
-
+      <div class="card">
+        <div class="card-icon">📊</div>
         <h3>Data Analytics</h3>
-
         <p>
           Excel, SQL, Python, Power BI, dashboards
           and business intelligence.
         </p>
-
       </div>
 
-      <div class="category-card">
-
-        <div class="category-icon">💰</div>
-
+      <div class="card">
+        <div class="card-icon">💰</div>
         <h3>Finance and Investment</h3>
-
         <p>
           Financial analysis, investment decisions,
           risk assessment and financial modelling.
         </p>
-
       </div>
 
-      <div class="category-card">
-
-        <div class="category-icon">🌱</div>
-
+      <div class="card">
+        <div class="card-icon">🌱</div>
         <h3>ESG and Sustainability</h3>
-
         <p>
           Environmental management, ESG reporting,
           carbon accounting and sustainability.
         </p>
-
       </div>
 
-      <div class="category-card">
-
-        <div class="category-icon">🎓</div>
-
+      <div class="card">
+        <div class="card-icon">🎓</div>
         <h3>Professional Training</h3>
-
         <p>
           Workshops, short-term courses, practical
           demonstrations and professional development.
         </p>
-
       </div>
 
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     TOOLS
-========================= -->
+<!-- TOOLS -->
 
 <section class="tools" id="tools">
-
   <div class="container">
 
-    <div class="section-title">
-
+    <div class="section-heading">
       <span>PRACTICAL APPLICATIONS</span>
-
       <h2>Tools and Calculators</h2>
-
       <p>
-        Use practical tools to support property valuation,
+        Practical tools for property valuation,
         financial analysis and technical calculations.
       </p>
-
     </div>
 
-    <div class="tools-grid">
+    <div class="card-grid">
 
       <div class="tool-card">
-
         <h3>Property Valuation Calculator</h3>
-
         <p>
           Estimate indicative property values using
           relevant valuation inputs and methods.
         </p>
-
         <!-- Replace # with your existing calculator URL -->
-        <a href="#contact" class="tool-link">
-          Enquire About Calculator →
-        </a>
-
+        <a href="#">Open Calculator →</a>
       </div>
 
       <div class="tool-card">
-
         <h3>Land Measurement Calculator</h3>
-
         <p>
-          Practical land area measurement and
-          conversion between commonly used units.
+          Calculate land areas and convert between
+          commonly used measurement units.
         </p>
-
         <!-- Replace # with your existing calculator URL -->
-        <a href="#contact" class="tool-link">
-          Enquire About Calculator →
-        </a>
-
+        <a href="#">Open Calculator →</a>
       </div>
 
       <div class="tool-card">
-
         <h3>Financial Analysis Tools</h3>
-
         <p>
           Financial calculations, investment analysis
           and Excel-based modelling resources.
         </p>
-
         <!-- Replace # with your existing calculator URL -->
-        <a href="#contact" class="tool-link">
-          Enquire About Tools →
-        </a>
-
+        <a href="#">Explore Tools →</a>
       </div>
 
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     TRAINING CONDUCTED
-========================= -->
+<!-- TRAINING CONDUCTED -->
 
 <section class="training-section" id="training-conducted">
-
   <div class="container">
 
-    <div class="section-title">
-
+    <div class="section-heading">
       <span>WORKSHOPS & PROFESSIONAL DEVELOPMENT</span>
-
       <h2>Training Conducted</h2>
-
       <p>
         Professional workshops integrating Artificial
         Intelligence, Finance, Data Analytics and
         Property Valuation.
       </p>
-
     </div>
 
     <div class="training-grid">
 
-      <!-- FIRST WORKSHOP -->
+      <!-- SEPTEMBER WORKSHOP -->
 
       <article class="training-card">
 
         <img
-          src="images/ai-finance-valuation-sept-2026.webp"
-          alt="AI in Finance and Valuation workshop, September 2026"
+          src="assets/ai-finance-valuation-sept-2026.webp"
+          alt="AARVF AI in Finance and Valuation September 2026 workshop poster"
           loading="lazy"
           width="1131"
           height="1600">
@@ -1060,17 +858,15 @@ footer p {
           </span>
 
         </div>
-
       </article>
 
-
-      <!-- SECOND WORKSHOP -->
+      <!-- OCTOBER WORKSHOP -->
 
       <article class="training-card">
 
         <img
-          src="images/ai-finance-valuation-oct-2026.webp"
-          alt="Second batch of AI in Finance and Valuation workshop, October 2026"
+          src="assets/ai-finance-valuation-oct-2026.webp"
+          alt="AARVF AI in Finance and Valuation second batch October 2026 workshop poster"
           loading="lazy"
           width="1131"
           height="1600">
@@ -1088,45 +884,31 @@ footer p {
           </span>
 
         </div>
-
       </article>
 
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     ABOUT
-========================= -->
+<!-- ABOUT -->
 
 <section class="about" id="about">
-
   <div class="container">
 
-    <div class="section-title">
-
+    <div class="section-heading">
       <span>ABOUT THE ACADEMY</span>
-
       <h2>About PL Academy</h2>
-
     </div>
 
     <div class="about-grid">
 
-      <div class="about-box">
-
-        <div class="initials">PL</div>
-
+      <div class="about-profile">
+        <div class="profile-circle">PL</div>
         <h3>PL Academy</h3>
-
         <p>
           Property Valuation, AI, Finance
           and Professional Training
         </p>
-
       </div>
 
       <div class="about-text">
@@ -1155,62 +937,44 @@ footer p {
           professional problem-solving.
         </p>
 
-        <div class="about-points">
-
+        <div class="about-skills">
           <div>Property Valuation</div>
-
           <div>AI and Data Science</div>
-
           <div>Environmental Engineering</div>
-
           <div>Professional Training</div>
-
         </div>
 
       </div>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     CONTACT
-========================= -->
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
-
   <div class="container">
 
-    <div class="section-title">
-
+    <div class="section-heading">
       <span>GET IN TOUCH</span>
-
       <h2>Contact PL Academy</h2>
-
       <p>
         For professional training, workshops,
         learning resources and collaboration enquiries.
       </p>
-
     </div>
 
     <div class="contact-grid">
 
-      <div class="contact-info">
-
+      <div class="contact-box">
         <h3>Connect With Us</h3>
 
-        <p>
-          <strong>Academy:</strong><br>
-          PL Academy
-        </p>
+        <p><strong>Academy:</strong><br>PL Academy</p>
 
         <p>
           <strong>Website:</strong><br>
-          pari142224.github.io/pl-academy/
+          <a href="https://pari142224.github.io/pl-academy/">
+            PL Academy Website
+          </a>
         </p>
 
         <p>
@@ -1218,11 +982,9 @@ footer p {
           Property Valuation, AI, Finance,
           Data Analytics and ESG.
         </p>
-
       </div>
 
-      <div class="contact-form">
-
+      <div class="contact-box contact-form">
         <h3>Send an Enquiry</h3>
 
         <form id="contactForm">
@@ -1250,53 +1012,34 @@ footer p {
             placeholder="Write your message..."
             required></textarea>
 
-          <button type="submit" class="btn btn-green">
+          <button type="submit" class="btn btn-primary">
             Send Enquiry
           </button>
 
         </form>
-
       </div>
 
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     FOOTER
-========================= -->
+<!-- FOOTER -->
 
 <footer>
-
   <div class="container footer-content">
 
     <div>
-
       <h3>PL ACADEMY</h3>
-
-      <p>
-        Learning, Analytics and Professional Development
-      </p>
-
+      <p>Learning, Analytics and Professional Development</p>
     </div>
 
     <div class="footer-links">
-
       <a href="#home">Home</a>
-
       <a href="#categories">Categories</a>
-
       <a href="#tools">Tools</a>
-
       <a href="#training-conducted">Training</a>
-
       <a href="#about">About</a>
-
       <a href="#contact">Contact</a>
-
     </div>
 
     <p>
@@ -1305,32 +1048,28 @@ footer p {
     </p>
 
   </div>
-
 </footer>
 
-
-<!-- =========================
-     JAVASCRIPT
-========================= -->
+<!-- JAVASCRIPT -->
 
 <script>
 
-// Mobile navigation
+// Mobile menu
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
-menuToggle.addEventListener("click", function () {
+menuToggle.addEventListener("click", function() {
 
-  const isOpen = navLinks.classList.toggle("show");
+  const opened = navLinks.classList.toggle("show");
 
-  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.textContent = opened ? "✕" : "☰";
 
-  menuToggle.textContent = isOpen ? "✕" : "☰";
+  menuToggle.setAttribute("aria-expanded", opened);
 
 });
 
-// Close mobile menu after clicking a link
+// Close menu after navigation
 
 document.querySelectorAll(".nav-links a").forEach(function(link) {
 
@@ -1338,22 +1077,22 @@ document.querySelectorAll(".nav-links a").forEach(function(link) {
 
     navLinks.classList.remove("show");
 
-    menuToggle.setAttribute("aria-expanded", "false");
-
     menuToggle.textContent = "☰";
+
+    menuToggle.setAttribute("aria-expanded", "false");
 
   });
 
 });
 
-// Automatic copyright year
+// Current year
 
 document.getElementById("year").textContent =
   new Date().getFullYear();
 
 // Contact form
 
-// Replace this address with your actual email address.
+// IMPORTANT: Replace with your actual email address.
 
 const academyEmail = "YOUR_EMAIL@example.com";
 
