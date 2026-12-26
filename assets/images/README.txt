@@ -3,7 +3,7 @@ PL ACADEMY IMAGE ASSETS
 This pack contains individual PNG graphics cropped from a generated PL Academy design sheet.
 
 Files:
-- pl-logo.png
+- p1.png
 - banner.png
 - property-valuation.png
 - excel-tools.png
