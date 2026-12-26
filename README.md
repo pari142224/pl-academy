@@ -28,3 +28,6 @@ The enquiry form opens WhatsApp with the visitor's details and message. The visi
 
 ## WhatsApp QR code
 The supplied WhatsApp QR code is displayed in the Contact section and links to your WhatsApp contact. Add your phone number in `config.js` if you want the enquiry form to open a pre-filled message.
+
+## Sample product added
+The Property Valuation Calculator sample workbook is stored at `assets/property-valuation-calculator-sample.xlsx` and is linked from the Featured Sample Product section on the homepage. The workbook includes Start Here, Property Inputs, Market Approach, Income Approach, Cost Approach, and Valuation Summary sheets.
