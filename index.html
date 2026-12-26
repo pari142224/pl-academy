@@ -1,1128 +1,283 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- ==========================================
+     PL ACADEMY IMAGE GALLERY
+=========================================== -->
 
-<title>PL Academy | Property Valuation, AI and Finance</title>
+<section id="academy-gallery" class="academy-gallery">
 
-<meta name="description" content="PL Academy offers professional learning in property valuation, AI, finance, data analytics, ESG and sustainability.">
+  <div class="gallery-container">
+
+    <div class="gallery-heading">
+      <span class="gallery-tag">PL ACADEMY</span>
+
+      <h2>Explore Our Academy</h2>
+
+      <p>
+        Discover our professional training programmes,
+        valuation tools, AI solutions, analytics and
+        sustainability initiatives.
+      </p>
+    </div>
+
+    <!-- Academy Banner -->
+
+    <div class="gallery-banner">
+      <img
+        src="assets/images/banner.png"
+        alt="PL Academy Professional Banner">
+    </div>
+
+    <!-- Image Gallery -->
+
+    <div class="gallery-grid">
+
+      <!-- 1. Academy Logo -->
+      <div class="gallery-card">
+        <img src="assets/images/pl-logo.png"
+             alt="PL Academy Logo">
+        <div class="gallery-caption">
+          <h3>PL Academy</h3>
+          <p>Our Academy Identity</p>
+        </div>
+      </div>
+
+      <!-- 2. Property Valuation -->
+      <div class="gallery-card">
+        <img src="assets/images/property-valuation.png"
+             alt="Property Valuation">
+        <div class="gallery-caption">
+          <h3>Property Valuation</h3>
+          <p>Land and Building Valuation</p>
+        </div>
+      </div>
+
+      <!-- 3. Excel Tools -->
+      <div class="gallery-card">
+        <img src="assets/images/excel-tools.png"
+             alt="Excel Tools">
+        <div class="gallery-caption">
+          <h3>Excel Tools</h3>
+          <p>Professional Excel Training and Tools</p>
+        </div>
+      </div>
+
+      <!-- 4. Data Analytics -->
+      <div class="gallery-card">
+        <img src="assets/images/data-analytics.png"
+             alt="Data Analytics">
+        <div class="gallery-caption">
+          <h3>Data Analytics</h3>
+          <p>Data Analysis and Visualisation</p>
+        </div>
+      </div>
+
+      <!-- 5. AI Analytics -->
+      <div class="gallery-card">
+        <img src="assets/images/ai-analytics.png"
+             alt="Artificial Intelligence Analytics">
+        <div class="gallery-caption">
+          <h3>AI and Machine Learning</h3>
+          <p>Intelligent Analytics and Prediction</p>
+        </div>
+      </div>
+
+      <!-- 6. ESG Sustainability -->
+      <div class="gallery-card">
+        <img src="assets/images/esg-sustainability.png"
+             alt="ESG and Sustainability">
+        <div class="gallery-caption">
+          <h3>ESG and Sustainability</h3>
+          <p>Environment, Social and Governance</p>
+        </div>
+      </div>
+
+      <!-- 7. Calculator -->
+      <div class="gallery-card">
+        <img src="assets/images/calculator.png"
+             alt="Property Valuation Calculator">
+        <div class="gallery-caption">
+          <h3>Online Calculators</h3>
+          <p>Practical Valuation and Calculation Tools</p>
+        </div>
+      </div>
+
+      <!-- 8. About Us -->
+      <div class="gallery-card">
+        <img src="assets/images/about-us.png"
+             alt="About PL Academy">
+        <div class="gallery-caption">
+          <h3>About PL Academy</h3>
+          <p>Our Expertise and Professional Services</p>
+        </div>
+      </div>
+
+      <!-- 9. Flyer 4 -->
+      <div class="gallery-card">
+        <img src="assets/Flyer%20(4).jpeg"
+             alt="PL Academy Training Flyer 1">
+        <div class="gallery-caption">
+          <h3>Training Flyer</h3>
+          <p>Professional Training Programmes</p>
+        </div>
+      </div>
+
+      <!-- 10. Flyer 5 -->
+      <div class="gallery-card">
+        <img src="assets/Flyer%20(5).jpeg"
+             alt="PL Academy Training Flyer 2">
+        <div class="gallery-caption">
+          <h3>Academy Programmes</h3>
+          <p>Courses and Training Information</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ==========================================
+     GALLERY CSS
+=========================================== -->
 
 <style>
-:root {
-  --green: #174d28;
-  --dark: #10351b;
-  --light: #79cb50;
-  --bg: #f5faf4;
-  --text: #26352a;
-}
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 85px;
-}
-
-body {
+.academy-gallery {
+  padding: 70px 20px;
+  background: #f4f9f5;
   font-family: Arial, sans-serif;
-  color: var(--text);
-  line-height: 1.6;
 }
 
-a {
-  text-decoration: none;
-}
-
-.container {
-  width: 90%;
-  max-width: 1150px;
+.gallery-container {
+  max-width: 1200px;
   margin: auto;
 }
 
-section {
-  padding: 75px 0;
-}
-
-.section-heading {
+.gallery-heading {
   text-align: center;
-  margin-bottom: 40px;
+  margin-bottom: 35px;
 }
 
-.section-heading span {
-  color: #249047;
+.gallery-tag {
+  display: inline-block;
+  color: #ffffff;
+  background: #15803d;
+  padding: 8px 20px;
+  border-radius: 30px;
   font-size: 13px;
   font-weight: bold;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
 }
 
-.section-heading h2 {
-  color: var(--green);
-  font-size: 35px;
-  margin: 10px 0;
+.gallery-heading h2 {
+  color: #14532d;
+  font-size: 34px;
+  margin: 15px 0;
 }
 
-.section-heading p {
+.gallery-heading p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.7;
   max-width: 700px;
   margin: auto;
-  color: #66716a;
 }
 
-/* NAVIGATION */
+/* Main banner */
 
-header {
-  background: white;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  box-shadow: 0 2px 12px rgba(0,0,0,.08);
-}
-
-.navbar {
-  min-height: 75px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: var(--green);
-  font-size: 23px;
-  font-weight: bold;
-}
-
-.logo-icon {
-  background: var(--green);
-  color: white;
-  padding: 7px 11px;
-  border-radius: 9px;
-}
-
-.nav-links {
-  display: flex;
-  gap: 25px;
-  list-style: none;
-  align-items: center;
-}
-
-.nav-links a {
-  color: #17251b;
-  font-size: 15px;
-  font-weight: bold;
-}
-
-.nav-links a:hover {
-  color: #29934a;
-}
-
-.menu-toggle {
-  display: none;
-  font-size: 27px;
-  border: none;
-  background: none;
-  cursor: pointer;
-  color: var(--green);
-}
-
-/* HOME */
-
-.hero {
-  background: linear-gradient(120deg, #10351b, #27853a);
-  color: white;
-  padding: 110px 0;
-}
-
-.hero-content {
-  max-width: 850px;
-}
-
-.hero-label {
-  display: inline-block;
-  padding: 8px 18px;
-  background: rgba(255,255,255,.15);
-  border-radius: 30px;
-  margin-bottom: 22px;
-  font-size: 13px;
-  font-weight: bold;
-}
-
-.hero h1 {
-  font-size: clamp(38px, 5vw, 60px);
-  line-height: 1.15;
-  margin-bottom: 20px;
-}
-
-.hero h1 span {
-  color: #a7ec77;
-}
-
-.hero p {
-  font-size: 18px;
-  max-width: 720px;
-  color: #e6f3e7;
-  margin-bottom: 28px;
-}
-
-.btn {
-  display: inline-block;
-  padding: 13px 25px;
-  border-radius: 7px;
-  font-weight: bold;
-  transition: .3s;
-}
-
-.btn-primary {
-  background: var(--light);
-  color: #123b20;
-}
-
-.btn-primary:hover {
-  background: white;
-}
-
-.btn-outline {
-  color: white;
-  border: 2px solid white;
-  margin-left: 10px;
-}
-
-/* INTRODUCTION */
-
-.intro-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
-  align-items: center;
-}
-
-.intro h2 {
-  font-size: 32px;
-  color: var(--green);
-  margin-bottom: 18px;
-}
-
-.intro p {
-  color: #66716a;
-  margin-bottom: 15px;
-}
-
-.intro-box {
-  background: #edf7eb;
-  padding: 32px;
-  border-left: 5px solid #6dbb4b;
-  border-radius: 12px;
-}
-
-.intro-box h3 {
-  color: var(--green);
-  margin-bottom: 15px;
-}
-
-.intro-box ul {
-  padding-left: 20px;
-}
-
-.intro-box li {
-  margin-bottom: 9px;
-}
-
-/* CATEGORIES */
-
-.categories {
-  background: var(--bg);
-}
-
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-}
-
-.card {
-  background: white;
-  padding: 27px;
-  border-radius: 13px;
-  border: 1px solid #e5eee5;
-  transition: .3s;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 22px rgba(0,0,0,.08);
-}
-
-.card-icon {
-  font-size: 30px;
-  margin-bottom: 12px;
-}
-
-.card h3 {
-  color: var(--green);
-  margin-bottom: 10px;
-}
-
-.card p {
-  color: #66716a;
-  font-size: 14px;
-}
-
-/* TOOLS */
-
-.tools {
-  background: white;
-}
-
-.tool-card {
-  border: 1px solid #e2eae2;
-  border-radius: 12px;
-  padding: 27px;
-  background: white;
-}
-
-.tool-card h3 {
-  color: var(--green);
-  margin-bottom: 12px;
-}
-
-.tool-card p {
-  color: #66716a;
-  margin-bottom: 15px;
-  font-size: 14px;
-}
-
-.tool-card a {
-  color: #258b42;
-  font-weight: bold;
-}
-
-/* TRAINING */
-
-.training-section {
-  background: #f0f8ef;
-}
-
-.training-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 30px;
-  max-width: 1000px;
-  margin: auto;
-}
-
-.training-card {
-  background: white;
-  border-radius: 16px;
+.gallery-banner {
+  margin-bottom: 35px;
   overflow: hidden;
-  border: 1px solid #dfe9df;
-  box-shadow: 0 5px 20px rgba(0,0,0,.07);
-  transition: .3s;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.10);
 }
 
-.training-card:hover {
-  transform: translateY(-5px);
-}
-
-.training-card img {
+.gallery-banner img {
   display: block;
   width: 100%;
   height: auto;
-  background: #eee;
+  max-height: 380px;
+  object-fit: cover;
 }
 
-.training-content {
-  padding: 23px;
-}
+/* Gallery cards */
 
-.training-content h3 {
-  color: var(--green);
-  font-size: 21px;
-  margin-bottom: 10px;
-}
-
-.training-content p {
-  color: #66716a;
-  margin-bottom: 5px;
-}
-
-.training-label {
-  display: inline-block;
-  background: #e7f5e7;
-  color: #17632e;
-  padding: 7px 15px;
-  border-radius: 25px;
-  font-size: 12px;
-  font-weight: bold;
-  margin-top: 13px;
-}
-
-/* ABOUT */
-
-.about-grid {
+.gallery-grid {
   display: grid;
-  grid-template-columns: .8fr 1.5fr;
-  gap: 40px;
-  align-items: center;
-}
-
-.about-profile {
-  background: linear-gradient(140deg, #174d28, #278b3e);
-  padding: 40px 25px;
-  color: white;
-  text-align: center;
-  border-radius: 15px;
-}
-
-.profile-circle {
-  width: 100px;
-  height: 100px;
-  border: 3px solid #a7ec77;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0 auto 20px;
-  font-size: 32px;
-  font-weight: bold;
-}
-
-.about-text h2 {
-  color: var(--green);
-  font-size: 31px;
-  margin-bottom: 15px;
-}
-
-.about-text p {
-  color: #66716a;
-  margin-bottom: 13px;
-}
-
-.about-skills {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-  margin-top: 20px;
-}
-
-.about-skills div {
-  padding: 12px;
-  background: #edf7eb;
-  color: var(--green);
-  border-radius: 8px;
-  font-weight: bold;
-  font-size: 14px;
-}
-
-/* CONTACT */
-
-.contact {
-  background: var(--bg);
-}
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 25px;
 }
 
-.contact-box {
-  background: white;
-  padding: 30px;
+.gallery-card {
+  background: #ffffff;
   border-radius: 13px;
-  border: 1px solid #e5eee5;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
 }
 
-.contact-box h3 {
-  color: var(--green);
-  margin-bottom: 18px;
+.gallery-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.14);
 }
 
-.contact-box p {
-  color: #66716a;
-  margin-bottom: 13px;
-}
-
-.contact-form input,
-.contact-form textarea {
+.gallery-card img {
+  display: block;
   width: 100%;
-  padding: 13px;
-  margin-bottom: 13px;
-  border: 1px solid #dce5dc;
-  border-radius: 7px;
-  font: inherit;
+  height: 220px;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 10px;
 }
 
-.contact-form textarea {
-  min-height: 120px;
+.gallery-caption {
+  padding: 18px;
+  text-align: center;
+  border-top: 3px solid #16a34a;
 }
 
-.contact-form button {
-  border: none;
-  cursor: pointer;
+.gallery-caption h3 {
+  color: #166534;
+  font-size: 19px;
+  margin: 0 0 8px;
 }
 
-/* FOOTER */
-
-footer {
-  background: #10351b;
-  color: white;
-  padding: 35px 0;
-}
-
-.footer-content {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 20px;
-}
-
-.footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-}
-
-.footer-links a {
-  color: white;
+.gallery-caption p {
+  color: #666;
   font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
 }
 
-.footer-links a:hover {
-  color: #a7ec77;
-}
+/* Tablet */
 
-footer p {
-  font-size: 13px;
-  color: #d5e5d5;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media(max-width: 900px) {
-  .nav-links {
-    gap: 13px;
-  }
-
-  .nav-links a {
-    font-size: 13px;
-  }
-
-  .card-grid {
+@media (max-width: 900px) {
+  .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media(max-width: 700px) {
+/* Mobile */
 
-  .navbar {
-    min-height: 68px;
+@media (max-width: 600px) {
+  .academy-gallery {
+    padding: 45px 15px;
   }
 
-  .menu-toggle {
-    display: block;
+  .gallery-heading h2 {
+    font-size: 27px;
   }
 
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 68px;
-    left: 0;
-    right: 0;
-    background: white;
-    padding: 22px 5%;
-    flex-direction: column;
-    align-items: flex-start;
-    box-shadow: 0 8px 15px rgba(0,0,0,.08);
-  }
-
-  .nav-links.show {
-    display: flex;
-  }
-
-  .hero {
-    padding: 75px 0;
-  }
-
-  .hero p {
-    font-size: 16px;
-  }
-
-  section {
-    padding: 55px 0;
-  }
-
-  .section-heading h2 {
-    font-size: 28px;
-  }
-
-  .intro-grid,
-  .about-grid,
-  .contact-grid {
+  .gallery-grid {
     grid-template-columns: 1fr;
   }
 
-  .card-grid,
-  .training-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .about-skills {
-    grid-template-columns: 1fr;
-  }
-
-  .footer-content {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .btn-outline {
-    margin-left: 0;
-    margin-top: 10px;
+  .gallery-card img {
+    height: 210px;
   }
 }
 
 </style>
-</head>
-
-<body>
-
-<!-- HEADER -->
-
-<header>
-  <div class="container navbar">
-
-    <a href="#home" class="logo">
-      <span class="logo-icon">PL</span>
-      PL ACADEMY
-    </a>
-
-    <button class="menu-toggle"
-      id="menuToggle"
-      aria-label="Toggle navigation"
-      aria-expanded="false">☰</button>
-
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#categories">Categories</a></li>
-      <li><a href="#tools">Tools</a></li>
-      <li><a href="#training-conducted">Training Conducted</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-
-  </div>
-</header>
-
-<!-- HOME -->
-
-<section class="hero" id="home">
-  <div class="container hero-content">
-
-    <span class="hero-label">
-      LEARNING | ANALYTICS | PROFESSIONAL TRAINING
-    </span>
-
-    <h1>
-      Welcome to <span>PL Academy</span><br>
-      Learn, Analyse and Create Value
-    </h1>
-
-    <p>
-      Professional learning in Property Valuation,
-      Artificial Intelligence, Finance, Data Analytics,
-      Environmental Engineering and Sustainability.
-    </p>
-
-    <a href="#categories" class="btn btn-primary">
-      Explore Categories
-    </a>
-
-    <a href="#training-conducted" class="btn btn-outline">
-      View Training
-    </a>
-
-  </div>
-</section>
-
-<!-- INTRODUCTION -->
-
-<section class="intro">
-  <div class="container intro-grid">
-
-    <div>
-      <h2>Practical Knowledge for Professional Growth</h2>
-
-      <p>
-        PL Academy provides learning resources, professional
-        training and practical tools for students, working
-        professionals, valuation practitioners and trainers.
-      </p>
-
-      <p>
-        Our focus is on connecting technical knowledge with
-        practical applications in property valuation,
-        financial analysis, artificial intelligence and
-        environmental sustainability.
-      </p>
-
-      <a href="#about" class="btn btn-primary">
-        Know More
-      </a>
-    </div>
-
-    <div class="intro-box">
-      <h3>Our Learning Areas</h3>
-      <ul>
-        <li>Property Valuation and Financial Modelling</li>
-        <li>Artificial Intelligence and Machine Learning</li>
-        <li>Excel, Power BI and Data Analytics</li>
-        <li>Environmental Engineering and ESG</li>
-        <li>Professional Workshops and Training</li>
-        <li>Practical Calculators and Learning Resources</li>
-      </ul>
-    </div>
-
-  </div>
-</section>
-
-<!-- CATEGORIES -->
-
-<section class="categories" id="categories">
-  <div class="container">
-
-    <div class="section-heading">
-      <span>EXPLORE OUR LEARNING AREAS</span>
-      <h2>Categories</h2>
-      <p>
-        Explore professional subjects and practical
-        learning resources offered by PL Academy.
-      </p>
-    </div>
-
-    <div class="card-grid">
-
-      <div class="card">
-        <div class="card-icon">🏢</div>
-        <h3>Property Valuation</h3>
-        <p>
-          Land and building valuation, valuation methods,
-          market analysis, DCF and financial modelling.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🤖</div>
-        <h3>Artificial Intelligence</h3>
-        <p>
-          AI, machine learning, predictive modelling,
-          automation and practical AI applications.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">📊</div>
-        <h3>Data Analytics</h3>
-        <p>
-          Excel, SQL, Python, Power BI, dashboards
-          and business intelligence.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">💰</div>
-        <h3>Finance and Investment</h3>
-        <p>
-          Financial analysis, investment decisions,
-          risk assessment and financial modelling.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🌱</div>
-        <h3>ESG and Sustainability</h3>
-        <p>
-          Environmental management, ESG reporting,
-          carbon accounting and sustainability.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🎓</div>
-        <h3>Professional Training</h3>
-        <p>
-          Workshops, short-term courses, practical
-          demonstrations and professional development.
-        </p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- TOOLS -->
-
-<section class="tools" id="tools">
-  <div class="container">
-
-    <div class="section-heading">
-      <span>PRACTICAL APPLICATIONS</span>
-      <h2>Tools and Calculators</h2>
-      <p>
-        Practical tools for property valuation,
-        financial analysis and technical calculations.
-      </p>
-    </div>
-
-    <div class="card-grid">
-
-      <div class="tool-card">
-        <h3>Property Valuation Calculator</h3>
-        <p>
-          Estimate indicative property values using
-          relevant valuation inputs and methods.
-        </p>
-        <!-- Replace # with your existing calculator URL -->
-        <a href="#">Open Calculator →</a>
-      </div>
-
-      <div class="tool-card">
-        <h3>Land Measurement Calculator</h3>
-        <p>
-          Calculate land areas and convert between
-          commonly used measurement units.
-        </p>
-        <!-- Replace # with your existing calculator URL -->
-        <a href="#">Open Calculator →</a>
-      </div>
-
-      <div class="tool-card">
-        <h3>Financial Analysis Tools</h3>
-        <p>
-          Financial calculations, investment analysis
-          and Excel-based modelling resources.
-        </p>
-        <!-- Replace # with your existing calculator URL -->
-        <a href="#">Explore Tools →</a>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- TRAINING CONDUCTED -->
-
-<section class="training-section" id="training-conducted">
-  <div class="container">
-
-    <div class="section-heading">
-      <span>WORKSHOPS & PROFESSIONAL DEVELOPMENT</span>
-      <h2>Training Conducted</h2>
-      <p>
-        Professional workshops integrating Artificial
-        Intelligence, Finance, Data Analytics and
-        Property Valuation.
-      </p>
-    </div>
-
-    <div class="training-grid">
-
-      <!-- SEPTEMBER WORKSHOP -->
-
-      <article class="training-card">
-
-        <img
-          src="assets/ai-finance-valuation-sept-2026.webp"
-          alt="AARVF AI in Finance and Valuation September 2026 workshop poster"
-          loading="lazy"
-          width="1131"
-          height="1600">
-
-        <div class="training-content">
-
-          <h3>AI in Finance and Valuation</h3>
-
-          <p>34-Hour Professional Workshop</p>
-
-          <p>5–21 September 2026</p>
-
-          <span class="training-label">
-            AARVF WORKSHOP
-          </span>
-
-        </div>
-      </article>
-
-      <!-- OCTOBER WORKSHOP -->
-
-      <article class="training-card">
-
-        <img
-          src="assets/ai-finance-valuation-oct-2026.webp"
-          alt="AARVF AI in Finance and Valuation second batch October 2026 workshop poster"
-          loading="lazy"
-          width="1131"
-          height="1600">
-
-        <div class="training-content">
-
-          <h3>AI in Finance and Valuation</h3>
-
-          <p>Second Batch | 34-Hour Workshop</p>
-
-          <p>17 October 2026 onwards</p>
-
-          <span class="training-label">
-            AARVF WORKSHOP
-          </span>
-
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-
-<section class="about" id="about">
-  <div class="container">
-
-    <div class="section-heading">
-      <span>ABOUT THE ACADEMY</span>
-      <h2>About PL Academy</h2>
-    </div>
-
-    <div class="about-grid">
-
-      <div class="about-profile">
-        <div class="profile-circle">PL</div>
-        <h3>PL Academy</h3>
-        <p>
-          Property Valuation, AI, Finance
-          and Professional Training
-        </p>
-      </div>
-
-      <div class="about-text">
-
-        <h2>About the Trainer</h2>
-
-        <p>
-          Dr. Paritosh Srivastava is an academician,
-          industry professional, IBBI Registered Valuer
-          in Land and Building, Environmental Engineer
-          and AI and Data Science professional.
-        </p>
-
-        <p>
-          He has 18 years of teaching and industry
-          experience, with academic and professional
-          interests in property valuation, optimisation,
-          environmental engineering, data science
-          and artificial intelligence.
-        </p>
-
-        <p>
-          His training approach connects technical
-          concepts with practical applications,
-          case studies, analytical tools and
-          professional problem-solving.
-        </p>
-
-        <div class="about-skills">
-          <div>Property Valuation</div>
-          <div>AI and Data Science</div>
-          <div>Environmental Engineering</div>
-          <div>Professional Training</div>
-        </div>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-
-<section class="contact" id="contact">
-  <div class="container">
-
-    <div class="section-heading">
-      <span>GET IN TOUCH</span>
-      <h2>Contact PL Academy</h2>
-      <p>
-        For professional training, workshops,
-        learning resources and collaboration enquiries.
-      </p>
-    </div>
-
-    <div class="contact-grid">
-
-      <div class="contact-box">
-        <h3>Connect With Us</h3>
-
-        <p><strong>Academy:</strong><br>PL Academy</p>
-
-        <p>
-          <strong>Website:</strong><br>
-          <a href="https://pari142224.github.io/pl-academy/">
-            PL Academy Website
-          </a>
-        </p>
-
-        <p>
-          <strong>Training Areas:</strong><br>
-          Property Valuation, AI, Finance,
-          Data Analytics and ESG.
-        </p>
-      </div>
-
-      <div class="contact-box contact-form">
-        <h3>Send an Enquiry</h3>
-
-        <form id="contactForm">
-
-          <input
-            type="text"
-            id="visitorName"
-            placeholder="Your Name"
-            required>
-
-          <input
-            type="email"
-            id="visitorEmail"
-            placeholder="Your Email"
-            required>
-
-          <input
-            type="text"
-            id="visitorSubject"
-            placeholder="Subject"
-            required>
-
-          <textarea
-            id="visitorMessage"
-            placeholder="Write your message..."
-            required></textarea>
-
-          <button type="submit" class="btn btn-primary">
-            Send Enquiry
-          </button>
-
-        </form>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-
-<footer>
-  <div class="container footer-content">
-
-    <div>
-      <h3>PL ACADEMY</h3>
-      <p>Learning, Analytics and Professional Development</p>
-    </div>
-
-    <div class="footer-links">
-      <a href="#home">Home</a>
-      <a href="#categories">Categories</a>
-      <a href="#tools">Tools</a>
-      <a href="#training-conducted">Training</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </div>
-
-    <p>
-      © <span id="year"></span> PL Academy.
-      All Rights Reserved.
-    </p>
-
-  </div>
-</footer>
-
-<!-- JAVASCRIPT -->
-
-<script>
-
-// Mobile menu
-
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
-
-menuToggle.addEventListener("click", function() {
-
-  const opened = navLinks.classList.toggle("show");
-
-  menuToggle.textContent = opened ? "✕" : "☰";
-
-  menuToggle.setAttribute("aria-expanded", opened);
-
-});
-
-// Close menu after navigation
-
-document.querySelectorAll(".nav-links a").forEach(function(link) {
-
-  link.addEventListener("click", function() {
-
-    navLinks.classList.remove("show");
-
-    menuToggle.textContent = "☰";
-
-    menuToggle.setAttribute("aria-expanded", "false");
-
-  });
-
-});
-
-// Current year
-
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
-// Contact form
-
-// IMPORTANT: Replace with your actual email address.
-
-const academyEmail = "YOUR_EMAIL@example.com";
-
-document.getElementById("contactForm").addEventListener(
-  "submit",
-  function(event) {
-
-    event.preventDefault();
-
-    const name = document.getElementById("visitorName").value;
-    const email = document.getElementById("visitorEmail").value;
-    const subject = document.getElementById("visitorSubject").value;
-    const message = document.getElementById("visitorMessage").value;
-
-    const body =
-      "Name: " + name +
-      "\nEmail: " + email +
-      "\n\nMessage:\n" + message;
-
-    const mailto =
-      "mailto:" + academyEmail +
-      "?subject=" + encodeURIComponent(subject) +
-      "&body=" + encodeURIComponent(body);
-
-    window.location.href = mailto;
-
-  }
-);
-
-</script>
-
-</body>
-</html>
