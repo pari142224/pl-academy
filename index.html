@@ -1,98 +1,494 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="PL Academy - Property Valuation, Excel Tools, Data Analytics, AI and Sustainability Training.">
-  <title>PL Academy | Learning, Valuation & Analytics</title>
+
+  <meta name="description" content="PL Academy offers Property Valuation Tools, Excel Calculators, Data Analytics, AI and Sustainability Training.">
+
+  <title>PL Academy | Professional Learning</title>
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="PL Academy home">
-      <span class="brand-mark">PL</span>
-      <span><strong>PL ACADEMY</strong><small>VALUATION • DATA • LEARNING</small></span>
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav id="mainNav">
-      <a href="#home">Home</a><a href="#categories">Categories</a><a href="#tools">Tools</a>
-      <a href="#about">About</a><a href="#contact">Contact</a>
-      <a class="nav-cta" href="#contact">Enquire Now</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow">LEARN • PRACTISE • GROW</p>
-        <h1>Practical learning for <span>better decisions.</span></h1>
-        <p class="lead">Explore property valuation, professional Excel tools, data analytics, AI and sustainability learning resources.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#categories">Explore Categories</a>
-          <a class="button button-outline" href="#contact">Contact the Academy</a>
-        </div>
-        <div class="whatsapp-inline">
-          <span class="whatsapp-symbol">✆</span>
-          <span><small>Connect on WhatsApp</small><a href="https://wa.me/917053618311" target="_blank" rel="noopener">+91-7053618311</a></span>
-        </div>
-      </div>
-      <div class="hero-panel">
-        <div class="panel-tag">PL ACADEMY</div>
-        <div class="panel-circle">PL</div>
-        <h2>Knowledge. Tools. Application.</h2>
-        <p>Learning resources and practical tools for students and professionals.</p>
-        <div class="panel-bottom"><span>VALUATION</span><span>ANALYTICS</span><span>AI</span></div>
-      </div>
-    </section>
+<!-- HEADER -->
+<header class="site-header">
 
-    <section class="section" id="categories">
-      <div class="section-heading"><p class="eyebrow">WHAT YOU CAN EXPLORE</p><h2>Learning categories</h2><p>Choose a subject area to explore courses and resources.</p></div>
-      <div class="card-grid">
-        <article class="info-card"><div class="card-icon">⌂</div><h3>Property Valuation</h3><p>Valuation concepts, methods, case studies and practical learning resources.</p></article>
-        <article class="info-card"><div class="card-icon">▦</div><h3>Excel Tools</h3><p>Practical spreadsheets, templates and calculators for professional work.</p></article>
-        <article class="info-card"><div class="card-icon">⌘</div><h3>Data Analytics</h3><p>Data analysis, visualisation, SQL, Python and applied analytics.</p></article>
-        <article class="info-card"><div class="card-icon">✧</div><h3>AI & Machine Learning</h3><p>Applied AI and machine learning concepts, tools and project-based learning.</p></article>
-        <article class="info-card"><div class="card-icon">♻</div><h3>ESG & Sustainability</h3><p>Environmental assessment, ESG frameworks and sustainability learning.</p></article>
-        <article class="info-card"><div class="card-icon">▤</div><h3>Professional Training</h3><p>Structured learning programmes and workshops for students and professionals.</p></article>
-      </div>
-    </section>
+  <a class="brand" href="#home">
+    <span class="brand-mark">PL</span>
+    <span>
+      <strong>PL ACADEMY</strong>
+      <small>Professional Learning</small>
+    </span>
+  </a>
 
-    <section class="section section-tint" id="tools">
-      <div class="section-heading"><p class="eyebrow">PRACTICAL RESOURCES</p><h2>Tools & downloads</h2><p>Downloadable resources will appear here after you add your files to the downloads folders.</p></div>
-      <div class="resource-grid">
-        <div class="resource-card"><div><span class="resource-type">EXCEL TOOLS</span><h3>Valuation calculators</h3><p>Add your Excel calculators to <code>assets/downloads/calculators/</code> and update the links here.</p></div><a href="#contact" class="text-link">Request a tool →</a></div>
-        <div class="resource-card"><div><span class="resource-type">LEARNING MATERIAL</span><h3>Courses & workbooks</h3><p>Add course presentations, PDFs and workbooks to <code>assets/downloads/courses/</code>.</p></div><a href="#contact" class="text-link">Enquire about courses →</a></div>
-      </div>
-    </section>
+  <button class="menu-toggle" id="menuToggle"
+          aria-label="Open navigation"
+          aria-expanded="false">☰</button>
 
-    <section class="section about-section" id="about">
-      <div class="about-mark">PL</div>
-      <div><p class="eyebrow">ABOUT PL ACADEMY</p><h2>Learning connected with practical application.</h2>
-        <p>PL Academy brings together learning resources and practical tools in property valuation, data analytics, artificial intelligence and sustainability.</p>
-        <p class="muted">Replace or expand this section with your approved academy profile, trainer biography, qualifications and experience.</p>
-      </div>
-    </section>
+  <nav id="mainNav">
+    <a href="#home">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#tools">Tools</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="nav-cta" href="#contact">Enquire Now</a>
+  </nav>
 
-    <section class="contact-section" id="contact">
-      <div class="contact-copy"><p class="eyebrow">LET'S CONNECT</p><h2>Have a question or want to learn with us?</h2>
-        <p>Contact PL Academy for course information, training enquiries and learning resources.</p>
-        <div class="contact-number"><span class="whatsapp-symbol">✆</span><div><small>Connect on WhatsApp</small><a href="https://wa.me/917053618311" target="_blank" rel="noopener">+91-7053618311</a></div></div>
-        <p class="small-note">Personal assistance available through WhatsApp.</p>
-      </div>
-      <form class="contact-form" id="enquiryForm">
-        <h3>Send an enquiry</h3>
-        <label for="name">Your name</label><input id="name" name="name" required placeholder="Enter your name">
-        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="Enter your email">
-        <label for="interest">Area of interest</label>
-        <select id="interest" name="interest"><option>Property Valuation</option><option>Excel Tools</option><option>Data Analytics</option><option>AI & Machine Learning</option><option>ESG & Sustainability</option><option>Professional Training</option><option>Other</option></select>
-        <label for="message">Message</label><textarea id="message" name="message" rows="4" required placeholder="How can we help?"></textarea>
-        <button class="button button-primary form-submit" type="submit">Send enquiry via WhatsApp</button>
-        <p class="form-note">WhatsApp will open with your message. You can review it before sending.</p>
-      </form>
-    </section>
-  </main>
+</header>
 
-  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">PL</span><span><strong>PL ACADEMY</strong><small>VALUATION • DATA • LEARNING</small></span></a><p>© <span id="year"></span> PL Academy. All rights reserved.</p><a href="https://wa.me/917053618311" target="_blank" rel="noopener">WhatsApp: +91-7053618311</a></footer>
-  <script src="script.js"></script>
+
+<main>
+
+<!-- HOME SECTION -->
+<section class="hero" id="home">
+
+  <div class="hero-copy">
+
+    <p class="eyebrow">LEARN • PRACTISE • GROW</p>
+
+    <h1>
+      Practical learning for
+      <span>better decisions.</span>
+    </h1>
+
+    <p class="lead">
+      Explore professional property valuation tools,
+      Excel calculators, data analytics, artificial
+      intelligence and sustainability learning resources.
+    </p>
+
+    <div class="hero-actions">
+      <a class="button button-primary" href="#categories">
+        Explore Categories
+      </a>
+
+      <a class="button button-outline" href="#contact">
+        Contact Academy
+      </a>
+    </div>
+
+    <div class="whatsapp-inline">
+      <span class="whatsapp-symbol">✆</span>
+
+      <span>
+        <small>Connect on WhatsApp</small>
+        <a href="https://wa.me/917053618311"
+           target="_blank">
+          +91-7053618311
+        </a>
+      </span>
+    </div>
+
+  </div>
+
+
+  <div class="hero-panel">
+
+    <div class="panel-tag">PL ACADEMY</div>
+
+    <div class="panel-circle">PL</div>
+
+    <h2>Knowledge. Tools. Application.</h2>
+
+    <p>
+      Practical learning resources for students
+      and professionals.
+    </p>
+
+    <div class="panel-bottom">
+      <span>VALUATION</span>
+      <span>ANALYTICS</span>
+      <span>AI</span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CATEGORIES SECTION -->
+<section class="section" id="categories">
+
+  <div class="section-heading">
+
+    <p class="eyebrow">WHAT YOU CAN EXPLORE</p>
+
+    <h2>Learning Categories</h2>
+
+    <p>
+      Explore our professional learning and training areas.
+    </p>
+
+  </div>
+
+
+  <div class="card-grid">
+
+    <article class="info-card">
+      <div class="card-icon">⌂</div>
+      <h3>Property Valuation</h3>
+      <p>
+        Property valuation methods, case studies,
+        practical tools and professional resources.
+      </p>
+    </article>
+
+
+    <article class="info-card">
+      <div class="card-icon">▦</div>
+      <h3>Excel Tools</h3>
+      <p>
+        Excel calculators, templates and
+        professional spreadsheets.
+      </p>
+    </article>
+
+
+    <article class="info-card">
+      <div class="card-icon">⌘</div>
+      <h3>Data Analytics</h3>
+      <p>
+        Python, SQL, data visualisation
+        and business analytics.
+      </p>
+    </article>
+
+
+    <article class="info-card">
+      <div class="card-icon">✧</div>
+      <h3>AI & Machine Learning</h3>
+      <p>
+        Artificial intelligence, machine learning
+        and practical projects.
+      </p>
+    </article>
+
+
+    <article class="info-card">
+      <div class="card-icon">♻</div>
+      <h3>ESG & Sustainability</h3>
+      <p>
+        Environmental assessment, ESG frameworks
+        and sustainability training.
+      </p>
+    </article>
+
+
+    <article class="info-card">
+      <div class="card-icon">▤</div>
+      <h3>Professional Training</h3>
+      <p>
+        Workshops, professional courses
+        and skill development programmes.
+      </p>
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- TOOLS AND DOWNLOADS SECTION -->
+<section class="section section-tint" id="tools">
+
+  <div class="section-heading">
+
+    <p class="eyebrow">PRACTICAL RESOURCES</p>
+
+    <h2>Tools & Downloads</h2>
+
+    <p>
+      Download professional Excel calculators
+      and learning resources from PL Academy.
+    </p>
+
+  </div>
+
+
+  <div class="resource-grid">
+
+    <!-- PROPERTY VALUATION CALCULATOR -->
+
+    <div class="resource-card">
+
+      <div>
+
+        <span class="resource-type">
+          FEATURED EXCEL TOOL
+        </span>
+
+        <h3>Property Valuation Calculator</h3>
+
+        <p>
+          An Excel workbook for indicative property
+          valuation analysis using Market Approach,
+          Income Approach and Cost Approach.
+        </p>
+
+        <ul>
+          <li>Property inputs and assumptions</li>
+          <li>Income capitalisation approach</li>
+          <li>Market comparison approach</li>
+          <li>Cost approach and valuation summary</li>
+        </ul>
+
+      </div>
+
+
+      <a
+        href="assets/downloads/calculators/AI_Valuation_Academy_Property_Valuation_Calculator.xlsx"
+        class="button button-primary"
+        download="PL-Academy-Property-Valuation-Calculator.xlsx">
+
+        Download Sample Excel ↓
+
+      </a>
+
+    </div>
+
+
+    <!-- OTHER CALCULATORS -->
+
+    <div class="resource-card">
+
+      <div>
+
+        <span class="resource-type">
+          MORE EXCEL TOOLS
+        </span>
+
+        <h3>Other Valuation Calculators</h3>
+
+        <p>
+          Additional land, income, cost and
+          financial calculators will be added here.
+        </p>
+
+      </div>
+
+      <a href="#contact" class="button button-outline">
+        Enquire About Other Tools
+      </a>
+
+    </div>
+
+
+    <!-- COURSES -->
+
+    <div class="resource-card">
+
+      <div>
+
+        <span class="resource-type">
+          LEARNING RESOURCES
+        </span>
+
+        <h3>Courses & Workbooks</h3>
+
+        <p>
+          Access professional presentations,
+          course materials, PDF notes and
+          practical workbooks.
+        </p>
+
+      </div>
+
+      <a href="#contact" class="button button-outline">
+        Enquire About Courses
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="section about-section" id="about">
+
+  <div class="about-mark">PL</div>
+
+  <div>
+
+    <p class="eyebrow">ABOUT PL ACADEMY</p>
+
+    <h2>
+      Learning connected with
+      practical application.
+    </h2>
+
+    <p>
+      PL Academy provides professional learning,
+      digital resources and practical tools in
+      property valuation, data analytics,
+      artificial intelligence and sustainability.
+    </p>
+
+    <p>
+      Our focus is on practical knowledge,
+      professional skills and applied learning
+      for students and working professionals.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="contact-section" id="contact">
+
+  <div class="contact-copy">
+
+    <p class="eyebrow">LET'S CONNECT</p>
+
+    <h2>
+      Have a question
+      or learning goal?
+    </h2>
+
+    <p>
+      Contact PL Academy for information about
+      courses, digital resources, training
+      programmes and professional learning.
+    </p>
+
+
+    <div class="contact-number">
+
+      <span class="whatsapp-symbol">✆</span>
+
+      <div>
+
+        <small>Connect on WhatsApp</small>
+
+        <a href="https://wa.me/917053618311"
+           target="_blank">
+
+          +91-7053618311
+
+        </a>
+
+      </div>
+
+    </div>
+
+    <p class="small-note">
+      Personal assistance available through WhatsApp.
+    </p>
+
+  </div>
+
+
+  <!-- ENQUIRY FORM -->
+
+  <form class="contact-form" id="enquiryForm">
+
+    <h3>Send an Enquiry</h3>
+
+    <label for="name">Your name</label>
+
+    <input
+      type="text"
+      id="name"
+      name="name"
+      placeholder="Enter your name"
+      required>
+
+
+    <label for="email">Email address</label>
+
+    <input
+      type="email"
+      id="email"
+      name="email"
+      placeholder="Enter your email">
+
+
+    <label for="interest">I am interested in</label>
+
+    <select id="interest" name="interest">
+
+      <option>Property Valuation Tools</option>
+      <option>Excel Tools</option>
+      <option>Data Analytics</option>
+      <option>AI & Machine Learning</option>
+      <option>ESG & Sustainability</option>
+      <option>Professional Training</option>
+      <option>Other</option>
+
+    </select>
+
+
+    <label for="message">Your message</label>
+
+    <textarea
+      id="message"
+      name="message"
+      rows="4"
+      placeholder="Tell us what you are looking for..."
+      required></textarea>
+
+
+    <button
+      class="button button-primary form-submit"
+      type="submit">
+
+      Send Enquiry via WhatsApp →
+
+    </button>
+
+    <p class="form-note">
+      Your message will open in WhatsApp
+      for you to review and send.
+    </p>
+
+  </form>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+  <a class="brand footer-brand" href="#home">
+
+    <span class="brand-mark">PL</span>
+
+    <span>
+      <strong>PL ACADEMY</strong>
+      <small>Professional Learning</small>
+    </span>
+
+  </a>
+
+
+  <p>
+    © <span id="year"></span>
+    PL Academy. All rights reserved.
+  </p>
+
+
+  <a href="https://wa.me/917053618311"
+     target="_blank">
+
+    WhatsApp: +91-7053618311
+
+  </a>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
 </body>
 </html>
+
