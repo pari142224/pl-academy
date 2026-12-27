@@ -7,18 +7,19 @@
 
 <title>PL Academy | Professional Learning Academy</title>
 
-<meta name="description" content="PL Academy offers professional training in Property Valuation, Data Science, Artificial Intelligence, Excel, Environmental Engineering, ESG and Sustainability.">
+<meta name="description" content="PL Academy provides professional training in Property Valuation, Data Science, Artificial Intelligence, Advanced Excel, Environmental Engineering, ESG and Sustainability.">
 
 <meta name="keywords" content="PL Academy, Property Valuation, IBBI Registered Valuer, AI Training, Data Analytics, Excel, ESG, Sustainability">
 
 <meta name="author" content="PL Academy">
+<meta name="theme-color" content="#123d31">
 
 <style>
 :root {
   --green: #123d31;
-  --dark: #102b25;
+  --dark: #0b251d;
   --gold: #d5a94d;
-  --light: #f4f7f5;
+  --light: #f3f7f4;
   --white: #ffffff;
   --text: #273b36;
   --muted: #687b75;
@@ -32,7 +33,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 85px;
+  scroll-padding-top: 90px;
 }
 
 body {
@@ -58,7 +59,7 @@ a {
 }
 
 .section {
-  padding: 85px 0;
+  padding: 80px 0;
 }
 
 .soft {
@@ -66,7 +67,7 @@ a {
 }
 
 .section-heading {
-  max-width: 750px;
+  max-width: 760px;
   margin: 0 auto 45px;
   text-align: center;
 }
@@ -146,24 +147,23 @@ header {
 nav {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 19px;
 }
 
 nav a {
   font-size: 13px;
   font-weight: 700;
   color: #344c43;
-  transition: .2s;
 }
 
 nav a:hover {
-  color: #c09235;
+  color: #bd9137;
 }
 
 nav .contact-link {
   background: var(--green);
   color: white;
-  padding: 11px 19px;
+  padding: 11px 18px;
   border-radius: 5px;
 }
 
@@ -178,11 +178,11 @@ nav .contact-link {
   cursor: pointer;
 }
 
-/* HERO BANNER */
+/* HOMEPAGE BANNER */
 
 .hero {
   background: #edf2ee;
-  padding: 30px 0 45px;
+  padding: 30px 0 40px;
 }
 
 .banner-wrap {
@@ -209,7 +209,7 @@ nav .contact-link {
 
 .btn {
   display: inline-block;
-  padding: 13px 25px;
+  padding: 12px 24px;
   border-radius: 5px;
   font-size: 14px;
   font-weight: 700;
@@ -237,7 +237,7 @@ nav .contact-link {
   color: white;
 }
 
-/* ACADEMY HIGHLIGHTS */
+/* HIGHLIGHTS */
 
 .highlights {
   background: var(--green);
@@ -260,7 +260,7 @@ nav .contact-link {
 .about-layout {
   display: grid;
   grid-template-columns: 1fr 1.15fr;
-  gap: 55px;
+  gap: 50px;
   align-items: center;
 }
 
@@ -278,8 +278,8 @@ nav .contact-link {
 
 .about-copy h3 {
   color: var(--green);
-  font-size: 28px;
-  margin-bottom: 8px;
+  font-size: 27px;
+  margin-bottom: 10px;
 }
 
 .expertise {
@@ -301,7 +301,7 @@ nav .contact-link {
 /* TRAINER */
 
 .trainer-box {
-  margin-top: 65px;
+  margin-top: 60px;
   padding: 35px;
   background: #f5f7f5;
   border-radius: 12px;
@@ -313,7 +313,7 @@ nav .contact-link {
 
 .trainer-box img {
   width: 190px;
-  height: 210px;
+  height: 220px;
   object-fit: cover;
   object-position: center;
   border-radius: 10px;
@@ -330,7 +330,7 @@ nav .contact-link {
   margin-bottom: 10px;
 }
 
-/* PROGRAMMES */
+/* PROGRAMME CARDS */
 
 .card-grid {
   display: grid;
@@ -417,7 +417,7 @@ nav .contact-link {
   margin-bottom: 15px;
 }
 
-/* TRAINING TOPICS */
+/* DATA AND AI TOPICS */
 
 .topic-grid {
   display: grid;
@@ -520,6 +520,29 @@ nav .contact-link {
 .gallery-card p {
   font-size: 13px;
   color: var(--muted);
+}
+
+/* FLYERS */
+
+.flyer-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.flyer-row a {
+  display: block;
+  border: 1px solid #e5ebe6;
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+}
+
+.flyer-row img {
+  width: 100%;
+  max-height: 450px;
+  object-fit: contain;
 }
 
 /* CONTACT */
@@ -633,7 +656,7 @@ footer a {
   font-size: 13px;
 }
 
-/* WHATSAPP FLOAT BUTTON */
+/* WHATSAPP BUTTON */
 
 .whatsapp-float {
   position: fixed;
@@ -653,7 +676,8 @@ footer a {
 
 /* RESPONSIVE DESIGN */
 
-@media (max-width: 900px) {
+@media (max-width: 950px) {
+
   nav {
     gap: 12px;
   }
@@ -704,7 +728,7 @@ footer a {
   }
 
   .section {
-    padding: 60px 0;
+    padding: 55px 0;
   }
 
   .about-layout,
@@ -731,7 +755,8 @@ footer a {
   .card-grid,
   .topic-grid,
   .resource-grid,
-  .gallery-grid {
+  .gallery-grid,
+  .flyer-row {
     grid-template-columns: 1fr;
   }
 
@@ -751,6 +776,7 @@ footer a {
 }
 
 @media (max-width: 400px) {
+
   .resource-card {
     flex-direction: column;
   }
@@ -759,6 +785,7 @@ footer a {
     width: 90%;
     text-align: center;
   }
+
 }
 </style>
 </head>
@@ -768,615 +795,714 @@ footer a {
 <!-- HEADER -->
 
 <header>
-  <div class="header-inner">
+<div class="header-inner">
 
-    <a href="#home" class="brand">
-      <span class="brand-mark">PL</span>
-      <span class="brand-name">
-        <strong>PL ACADEMY</strong>
-        <small>PROFESSIONAL LEARNING ACADEMY</small>
-      </span>
-    </a>
+<a href="#home" class="brand">
+  <span class="brand-mark">PL</span>
 
-    <button class="menu-toggle" id="menuToggle"
-      aria-label="Open navigation" aria-expanded="false">☰</button>
+  <span class="brand-name">
+    <strong>PL ACADEMY</strong>
+    <small>PROFESSIONAL LEARNING ACADEMY</small>
+  </span>
+</a>
 
-    <nav id="mainNav">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#courses">Courses</a>
-      <a href="#valuation">Valuation</a>
-      <a href="#resources">Resources</a>
-      <a href="#training">Training</a>
-      <a href="#contact" class="contact-link">Contact</a>
-    </nav>
+<button class="menu-toggle" id="menuToggle"
+  aria-label="Open navigation"
+  aria-expanded="false">☰</button>
 
-  </div>
+<nav id="mainNav" aria-label="Main navigation">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#courses">Courses</a>
+  <a href="#valuation">Valuation</a>
+  <a href="#resources">Resources</a>
+  <a href="#training">Training</a>
+  <a href="#contact" class="contact-link">Contact</a>
+</nav>
+
+</div>
 </header>
 
-<!-- HOMEPAGE -->
+<!-- HOMEPAGE BANNER -->
 
 <section class="hero" id="home">
 
-  <div class="banner-wrap">
-    <img src="banner.png.png"
-      alt="PL Academy professional learning banner">
-  </div>
+<div class="banner-wrap">
+  <img
+    src="assets/images/banner.png.png"
+    alt="PL Academy Professional Learning Banner">
+</div>
 
-  <div class="hero-actions">
-    <a href="#courses" class="btn btn-primary">
-      Explore Programmes
-    </a>
+<div class="hero-actions">
+  <a href="#courses" class="btn btn-primary">
+    Explore Programmes
+  </a>
 
-    <a href="#contact" class="btn btn-outline">
-      Enquire Now
-    </a>
-  </div>
+  <a href="#contact" class="btn btn-outline">
+    Enquire Now
+  </a>
+</div>
 
 </section>
 
 <!-- HIGHLIGHTS -->
 
 <div class="highlights">
-  <div class="container highlight-inner">
-    <span>PROPERTY VALUATION</span>
-    <span>DATA SCIENCE & AI</span>
-    <span>EXCEL & ANALYTICS</span>
-    <span>ESG & SUSTAINABILITY</span>
-    <span>PROFESSIONAL TRAINING</span>
-  </div>
+<div class="container highlight-inner">
+  <span>PROPERTY VALUATION</span>
+  <span>DATA SCIENCE & AI</span>
+  <span>EXCEL & ANALYTICS</span>
+  <span>ESG & SUSTAINABILITY</span>
+  <span>PROFESSIONAL TRAINING</span>
+</div>
 </div>
 
 <main>
 
-<!-- ABOUT -->
+<!-- ABOUT ACADEMY -->
 
 <section class="section" id="about">
-  <div class="container">
+<div class="container">
 
-    <div class="section-heading">
-      <div class="eyebrow">ABOUT THE ACADEMY</div>
-      <h2>Knowledge into Practical Skills</h2>
-      <p>
-        PL Academy is a professional learning and training
-        platform committed to developing practical skills,
-        technical expertise and professional competence.
-      </p>
-    </div>
+<div class="section-heading">
+  <div class="eyebrow">ABOUT THE ACADEMY</div>
+  <h2>Knowledge into Practical Skills</h2>
 
-    <div class="about-layout">
+  <p>
+    PL Academy is a professional learning and training
+    platform committed to developing practical skills,
+    technical expertise and professional competence.
+  </p>
+</div>
 
-      <div class="about-image">
-        <img src="about-us.png"
-          alt="About PL Academy">
-      </div>
+<div class="about-layout">
 
-      <div class="about-copy">
-        <h3>Professional Learning Academy</h3>
+<div class="about-image">
+  <img
+    src="assets/images/about-us.png"
+    alt="About PL Academy">
+</div>
 
-        <p>
-          We bridge the gap between theoretical knowledge
-          and real-world applications through structured
-          training, hands-on learning and industry-relevant
-          programmes.
-        </p>
+<div class="about-copy">
 
-        <p>
-          Our training covers Property Valuation, Data
-          Science and Artificial Intelligence, Environmental
-          Engineering, Sustainability and ESG, Fire Safety
-          and professional software applications.
-        </p>
+<h3>Professional Learning Academy</h3>
 
-        <p>
-          We focus on practical exercises, case studies,
-          analytical tools and application-oriented learning
-          for students, professionals and organisations.
-        </p>
+<p>
+  We bridge the gap between theoretical knowledge
+  and real-world applications through structured
+  training, hands-on learning and industry-relevant
+  programmes.
+</p>
 
-        <div class="expertise">
-          <span>Property Valuation</span>
-          <span>Data Science</span>
-          <span>Artificial Intelligence</span>
-          <span>Environmental Engineering</span>
-          <span>ESG & Sustainability</span>
-        </div>
+<p>
+  Our training covers Property Valuation, Data Science
+  and Artificial Intelligence, Environmental Engineering,
+  Sustainability and ESG, Fire Safety and professional
+  software applications.
+</p>
 
-        <a href="#contact" class="btn btn-primary">
-          Discuss Training Requirements
-        </a>
-      </div>
+<p>
+  We focus on practical exercises, case studies,
+  analytical tools and application-oriented learning
+  for students, professionals and organisations.
+</p>
 
-    </div>
+<div class="expertise">
+  <span>Property Valuation</span>
+  <span>Data Science</span>
+  <span>Artificial Intelligence</span>
+  <span>Environmental Engineering</span>
+  <span>ESG & Sustainability</span>
+</div>
 
-    <!-- TRAINER PROFILE -->
+<a href="#contact" class="btn btn-primary">
+  Discuss Training Requirements
+</a>
 
-    <div class="trainer-box">
+</div>
+</div>
 
-      <img src="trainer-photo.webp.png"
-        alt="Dr. Paritosh Srivastava">
+<!-- TRAINER PROFILE -->
 
-      <div>
-        <div class="eyebrow">TRAINER & VALUATION PROFESSIONAL</div>
+<div class="trainer-box">
 
-        <h3>Dr. Paritosh Srivastava</h3>
+<img
+  src="assets/images/trainer-photo.webp.png"
+  alt="Dr. Paritosh Srivastava">
 
-        <p>
-          IBBI Registered Valuer (Land & Building),
-          Environmental Engineer, Data Science and
-          Sustainability Trainer.
-        </p>
+<div>
 
-        <p>
-          Training areas include Property Valuation,
-          Environmental Engineering, Data Analytics,
-          Machine Learning, Excel-based tools,
-          Artificial Intelligence and ESG frameworks.
-        </p>
+<div class="eyebrow">
+  TRAINER & VALUATION PROFESSIONAL
+</div>
 
-        <p>
-          <strong>18 years of teaching and industry experience.</strong>
-        </p>
+<h3>Dr. Paritosh Srivastava</h3>
 
-        <a href="#contact" class="card-link">
-          Discuss a training requirement →
-        </a>
-      </div>
+<p>
+  IBBI Registered Valuer (Land & Building),
+  Environmental Engineer, Data Science and
+  Sustainability Trainer.
+</p>
 
-    </div>
+<p>
+  Training areas include Property Valuation,
+  Environmental Engineering, Data Analytics,
+  Machine Learning, Excel-based tools,
+  Artificial Intelligence and ESG frameworks.
+</p>
 
-  </div>
+<p>
+  <strong>
+    18 years of teaching and industry experience.
+  </strong>
+</p>
+
+<a href="#contact" class="card-link">
+  Discuss a training requirement →
+</a>
+
+</div>
+</div>
+
+</div>
 </section>
 
 <!-- COURSES -->
 
 <section class="section soft" id="courses">
-  <div class="container">
+<div class="container">
 
-    <div class="section-heading">
-      <div class="eyebrow">COURSES & TRAINING</div>
-      <h2>Professional Learning Programmes</h2>
-      <p>
-        Application-oriented training for individuals,
-        students, institutions and working professionals.
-      </p>
-    </div>
+<div class="section-heading">
+  <div class="eyebrow">COURSES & TRAINING</div>
 
-    <div class="card-grid">
+  <h2>Professional Learning Programmes</h2>
 
-      <article class="info-card">
-        <img src="property-valuation.png"
-          alt="Property valuation training" loading="lazy">
-        <div class="card-content">
-          <h3>Property Valuation</h3>
-          <p>
-            Land and building valuation, valuation approaches,
-            standards, reports and practical case studies.
-          </p>
-          <a href="#valuation" class="card-link">
-            Explore valuation →
-          </a>
-        </div>
-      </article>
+  <p>
+    Application-oriented training for individuals,
+    students, institutions and working professionals.
+  </p>
+</div>
 
-      <article class="info-card">
-        <img src="excel-tools.png"
-          alt="Advanced Excel training" loading="lazy">
-        <div class="card-content">
-          <h3>Advanced Excel & Tools</h3>
-          <p>
-            Advanced formulas, dashboards, data analysis,
-            automation and professional calculators.
-          </p>
-          <a href="#resources" class="card-link">
-            Explore tools →
-          </a>
-        </div>
-      </article>
+<div class="card-grid">
 
-      <article class="info-card">
-        <img src="ai-analytics.png"
-          alt="Artificial intelligence training" loading="lazy">
-        <div class="card-content">
-          <h3>Artificial Intelligence</h3>
-          <p>
-            AI applications, machine learning, predictive
-            analytics and generative AI tools.
-          </p>
-          <a href="#data-ai" class="card-link">
-            Explore topics →
-          </a>
-        </div>
-      </article>
+<article class="info-card">
+  <img src="assets/images/property-valuation.png"
+       alt="Property valuation training" loading="lazy">
 
-      <article class="info-card">
-        <img src="data-analytics.png"
-          alt="Data analytics training" loading="lazy">
-        <div class="card-content">
-          <h3>Data Science & Analytics</h3>
-          <p>
-            Python, SQL, Power BI, data visualisation,
-            statistical analysis and predictive modelling.
-          </p>
-          <a href="#data-ai" class="card-link">
-            Explore topics →
-          </a>
-        </div>
-      </article>
-
-      <article class="info-card">
-        <img src="esg-sustainability.png"
-          alt="ESG and sustainability training" loading="lazy">
-        <div class="card-content">
-          <h3>ESG & Sustainability</h3>
-          <p>
-            ESG frameworks, GHG accounting, sustainability
-            reporting, environmental indicators and Net Zero.
-          </p>
-          <a href="#esg" class="card-link">
-            Explore topics →
-          </a>
-        </div>
-      </article>
-
-      <article class="info-card">
-        <img src="about-us.png"
-          alt="Institutional professional workshops" loading="lazy">
-        <div class="card-content">
-          <h3>Institutional Workshops</h3>
-          <p>
-            Faculty development programmes, technical
-            workshops, software demonstrations and
-            customised training sessions.
-          </p>
-          <a href="#contact" class="card-link">
-            Request a workshop →
-          </a>
-        </div>
-      </article>
-
-    </div>
+  <div class="card-content">
+    <h3>Property Valuation</h3>
+    <p>
+      Land and building valuation, valuation approaches,
+      standards, reports and practical case studies.
+    </p>
+    <a href="#valuation" class="card-link">
+      Explore valuation →
+    </a>
   </div>
+</article>
+
+<article class="info-card">
+  <img src="assets/images/excel-tools.png"
+       alt="Advanced Excel training" loading="lazy">
+
+  <div class="card-content">
+    <h3>Advanced Excel & Tools</h3>
+    <p>
+      Advanced formulas, dashboards, data analysis,
+      automation and professional calculators.
+    </p>
+    <a href="#resources" class="card-link">
+      Explore tools →
+    </a>
+  </div>
+</article>
+
+<article class="info-card">
+  <img src="assets/images/ai-analytics.png"
+       alt="Artificial intelligence training" loading="lazy">
+
+  <div class="card-content">
+    <h3>Artificial Intelligence</h3>
+    <p>
+      AI applications, machine learning, predictive
+      analytics and generative AI tools.
+    </p>
+    <a href="#data-ai" class="card-link">
+      Explore topics →
+    </a>
+  </div>
+</article>
+
+<article class="info-card">
+  <img src="assets/images/data-analytics.png"
+       alt="Data analytics training" loading="lazy">
+
+  <div class="card-content">
+    <h3>Data Science & Analytics</h3>
+    <p>
+      Python, SQL, Power BI, data visualisation,
+      statistical analysis and predictive modelling.
+    </p>
+    <a href="#data-ai" class="card-link">
+      Explore topics →
+    </a>
+  </div>
+</article>
+
+<article class="info-card">
+  <img src="assets/images/esg-sustainability.png"
+       alt="ESG and sustainability training" loading="lazy">
+
+  <div class="card-content">
+    <h3>ESG & Sustainability</h3>
+    <p>
+      ESG frameworks, GHG accounting, sustainability
+      reporting, environmental indicators and Net Zero.
+    </p>
+    <a href="#esg" class="card-link">
+      Explore topics →
+    </a>
+  </div>
+</article>
+
+<article class="info-card">
+  <img src="assets/images/about-us.png"
+       alt="Institutional workshops" loading="lazy">
+
+  <div class="card-content">
+    <h3>Institutional Workshops</h3>
+    <p>
+      Faculty development programmes, technical
+      workshops, software demonstrations and
+      customised training sessions.
+    </p>
+    <a href="#contact" class="card-link">
+      Request a workshop →
+    </a>
+  </div>
+</article>
+
+</div>
+</div>
 </section>
 
 <!-- VALUATION -->
 
 <section class="section" id="valuation">
-  <div class="container">
+<div class="container">
 
-    <div class="section-heading">
-      <div class="eyebrow">VALUATION & PROFESSIONAL RESOURCES</div>
-      <h2>Property Valuation and Analytical Tools</h2>
-      <p>
-        Practical learning in land and building valuation,
-        analytical methods and spreadsheet-based tools.
-      </p>
-    </div>
-
-    <div class="valuation-panel">
-
-      <article class="valuation-item">
-        <img src="property-valuation.png"
-          alt="Land and building valuation" loading="lazy">
-        <div>
-          <h3>Land & Building Valuation</h3>
-          <p>
-            Market approach, income approach, cost approach,
-            valuation inputs, assumptions, standards
-            and reporting requirements.
-          </p>
-          <a href="#contact" class="btn btn-outline">
-            Enquire Now
-          </a>
-        </div>
-      </article>
-
-      <article class="valuation-item">
-        <img src="calculator.png"
-          alt="Valuation calculator" loading="lazy">
-        <div>
-          <h3>Practical Valuation Calculators</h3>
-          <p>
-            Spreadsheet-based tools for property valuation,
-            land measurement, calculations and analytical
-            learning.
-          </p>
-          <a href="#resources" class="btn btn-primary">
-            View Resources
-          </a>
-        </div>
-      </article>
-
-    </div>
-
+<div class="section-heading">
+  <div class="eyebrow">
+    VALUATION & PROFESSIONAL RESOURCES
   </div>
+
+  <h2>Property Valuation and Analytical Tools</h2>
+
+  <p>
+    Practical learning in land and building valuation,
+    analytical methods and spreadsheet-based tools.
+  </p>
+</div>
+
+<div class="valuation-panel">
+
+<article class="valuation-item">
+
+<img src="assets/images/property-valuation.png"
+     alt="Land and building valuation" loading="lazy">
+
+<div>
+  <h3>Land & Building Valuation</h3>
+
+  <p>
+    Market approach, income approach, cost approach,
+    valuation inputs, assumptions, standards
+    and reporting requirements.
+  </p>
+
+  <a href="#contact" class="btn btn-outline">
+    Enquire Now
+  </a>
+</div>
+
+</article>
+
+<article class="valuation-item">
+
+<img src="assets/images/calculator.png"
+     alt="Valuation calculator" loading="lazy">
+
+<div>
+  <h3>Practical Valuation Calculators</h3>
+
+  <p>
+    Spreadsheet-based tools for property valuation,
+    land measurement, calculations and analytical
+    learning.
+  </p>
+
+  <a href="#resources" class="btn btn-primary">
+    View Resources
+  </a>
+</div>
+
+</article>
+
+</div>
+</div>
 </section>
 
-<!-- DATA AI -->
+<!-- DATA SCIENCE AND AI -->
 
 <section class="section soft" id="data-ai">
-  <div class="container">
+<div class="container">
 
-    <div class="section-heading">
-      <div class="eyebrow">DATA SCIENCE & TECHNOLOGY</div>
-      <h2>Data, AI and Analytics Training</h2>
-      <p>
-        Technical programmes designed around practical
-        applications and real-world datasets.
-      </p>
-    </div>
+<div class="section-heading">
+  <div class="eyebrow">DATA SCIENCE & TECHNOLOGY</div>
 
-    <div class="topic-grid">
+  <h2>Data, AI and Analytics Training</h2>
 
-      <div class="topic">
-        <span class="topic-number">01</span>
-        <div>
-          <h3>Python & SQL</h3>
-          <p>Programming, data handling, databases and analytical workflows.</p>
-        </div>
-      </div>
+  <p>
+    Technical programmes designed around practical
+    applications and real-world datasets.
+  </p>
+</div>
 
-      <div class="topic">
-        <span class="topic-number">02</span>
-        <div>
-          <h3>Data Analytics & Visualisation</h3>
-          <p>Exploratory data analysis, dashboards, Power BI and reporting.</p>
-        </div>
-      </div>
+<div class="topic-grid">
 
-      <div class="topic">
-        <span class="topic-number">03</span>
-        <div>
-          <h3>Machine Learning</h3>
-          <p>Regression, classification, model evaluation and predictive analytics.</p>
-        </div>
-      </div>
-
-      <div class="topic">
-        <span class="topic-number">04</span>
-        <div>
-          <h3>Generative AI Applications</h3>
-          <p>AI tools, prompt engineering and responsible professional applications.</p>
-        </div>
-      </div>
-
-    </div>
-
+<div class="topic">
+  <span class="topic-number">01</span>
+  <div>
+    <h3>Python & SQL</h3>
+    <p>
+      Programming, data handling, databases
+      and analytical workflows.
+    </p>
   </div>
+</div>
+
+<div class="topic">
+  <span class="topic-number">02</span>
+  <div>
+    <h3>Data Analytics & Visualisation</h3>
+    <p>
+      Exploratory data analysis, dashboards,
+      Power BI and reporting.
+    </p>
+  </div>
+</div>
+
+<div class="topic">
+  <span class="topic-number">03</span>
+  <div>
+    <h3>Machine Learning</h3>
+    <p>
+      Regression, classification, model evaluation
+      and predictive analytics.
+    </p>
+  </div>
+</div>
+
+<div class="topic">
+  <span class="topic-number">04</span>
+  <div>
+    <h3>Generative AI Applications</h3>
+    <p>
+      AI tools, prompt engineering and responsible
+      professional applications.
+    </p>
+  </div>
+</div>
+
+</div>
+</div>
 </section>
 
 <!-- ESG -->
 
 <section class="section" id="esg">
-  <div class="container">
+<div class="container">
 
-    <div class="section-heading">
-      <div class="eyebrow">ENVIRONMENT & SUSTAINABILITY</div>
-      <h2>ESG and Sustainability Learning</h2>
-      <p>
-        Environmental, sustainability and reporting
-        concepts for students and professionals.
-      </p>
-    </div>
+<div class="section-heading">
+  <div class="eyebrow">ENVIRONMENT & SUSTAINABILITY</div>
 
-    <div class="card-grid">
+  <h2>ESG and Sustainability Learning</h2>
 
-      <article class="info-card">
-        <img src="esg-sustainability.png"
-          alt="ESG fundamentals" loading="lazy">
-        <div class="card-content">
-          <h3>ESG Fundamentals</h3>
-          <p>
-            Environmental, Social and Governance principles,
-            materiality and organisational context.
-          </p>
-        </div>
-      </article>
+  <p>
+    Environmental, sustainability and reporting
+    concepts for students and professionals.
+  </p>
+</div>
 
-      <article class="info-card">
-        <img src="data-analytics.png"
-          alt="GHG and net zero analytics" loading="lazy">
-        <div class="card-content">
-          <h3>GHG Accounting & Net Zero</h3>
-          <p>
-            Emissions scopes, greenhouse gas accounting,
-            reduction planning and Net Zero concepts.
-          </p>
-        </div>
-      </article>
+<div class="card-grid">
 
-      <article class="info-card">
-        <img src="about-us.png"
-          alt="Sustainability reporting" loading="lazy">
-        <div class="card-content">
-          <h3>Reporting Frameworks</h3>
-          <p>
-            BRSR, GRI, SASB, TCFD, CSRD, ISO and
-            sustainability disclosures.
-          </p>
-        </div>
-      </article>
+<article class="info-card">
+  <img src="assets/images/esg-sustainability.png"
+       alt="ESG fundamentals" loading="lazy">
 
-    </div>
-
+  <div class="card-content">
+    <h3>ESG Fundamentals</h3>
+    <p>
+      Environmental, Social and Governance principles,
+      materiality and organisational context.
+    </p>
   </div>
+</article>
+
+<article class="info-card">
+  <img src="assets/images/data-analytics.png"
+       alt="GHG and Net Zero analytics" loading="lazy">
+
+  <div class="card-content">
+    <h3>GHG Accounting & Net Zero</h3>
+    <p>
+      Emissions scopes, greenhouse gas accounting,
+      reduction planning and Net Zero concepts.
+    </p>
+  </div>
+</article>
+
+<article class="info-card">
+  <img src="assets/images/about-us.png"
+       alt="Sustainability reporting" loading="lazy">
+
+  <div class="card-content">
+    <h3>Reporting Frameworks</h3>
+    <p>
+      BRSR, GRI, SASB, TCFD, CSRD, ISO and
+      sustainability disclosures.
+    </p>
+  </div>
+</article>
+
+</div>
+</div>
 </section>
 
 <!-- RESOURCES -->
 
 <section class="section soft" id="resources">
-  <div class="container">
+<div class="container">
 
-    <div class="section-heading">
-      <div class="eyebrow">LEARNING RESOURCES</div>
-      <h2>Calculators & Professional Tools</h2>
-      <p>
-        Practical resources and spreadsheet-based
-        learning tools for professional applications.
-      </p>
-    </div>
+<div class="section-heading">
+  <div class="eyebrow">LEARNING RESOURCES</div>
 
-    <div class="resource-grid">
+  <h2>Calculators & Professional Tools</h2>
 
-      <article class="resource-card">
-        <img src="calculator.png"
-          alt="Property valuation calculator" loading="lazy">
-        <div>
-          <h3>Property Valuation Calculator</h3>
-          <p>
-            Practical spreadsheet-based valuation
-            calculations and learning resources.
-          </p>
-          <a href="#contact" class="card-link">
-            Request calculator →
-          </a>
-        </div>
-      </article>
+  <p>
+    Practical resources and spreadsheet-based
+    learning tools for professional applications.
+  </p>
+</div>
 
-      <article class="resource-card">
-        <img src="excel-tools.png"
-          alt="Excel professional tools" loading="lazy">
-        <div>
-          <h3>Advanced Excel Tools</h3>
-          <p>
-            Excel formulas, dashboards, automation
-            and professional analytical tools.
-          </p>
-          <a href="#contact" class="card-link">
-            Enquire about tools →
-          </a>
-        </div>
-      </article>
+<div class="resource-grid">
 
-    </div>
+<article class="resource-card">
 
-  </div>
+<img src="assets/images/calculator.png"
+     alt="Property valuation calculator" loading="lazy">
+
+<div>
+  <h3>Property Valuation Calculator</h3>
+
+  <p>
+    Practical spreadsheet-based valuation
+    calculations and learning resources.
+  </p>
+
+  <a href="assets/downloads/calculators/AI_Valuation_Academy_Property_Valuation_Calculator(1).xlsx"
+     class="btn btn-primary"
+     download>
+    Download Calculator
+  </a>
+</div>
+
+</article>
+
+<article class="resource-card">
+
+<img src="assets/images/excel-tools.png"
+     alt="Advanced Excel tools" loading="lazy">
+
+<div>
+  <h3>Advanced Excel Tools</h3>
+
+  <p>
+    Excel formulas, dashboards, automation
+    and professional analytical tools.
+  </p>
+
+  <a href="#contact" class="card-link">
+    Enquire about tools →
+  </a>
+</div>
+
+</article>
+
+</div>
+
+<p style="margin-top:22px;text-align:center;color:#687b75;font-size:12px;">
+If the calculator download shows a 404 error,
+check the exact Excel filename inside the calculators folder.
+</p>
+
+</div>
 </section>
 
-<!-- TRAINING -->
+<!-- TRAINING GALLERY -->
 
 <section class="section" id="training">
-  <div class="container">
+<div class="container">
 
-    <div class="section-heading">
-      <div class="eyebrow">TRAINING & PROFESSIONAL DEVELOPMENT</div>
-      <h2>Training Programmes and Activities</h2>
-      <p>
-        Professional learning across valuation,
-        analytics, technology and sustainability.
-      </p>
-    </div>
-
-    <div class="gallery-grid">
-
-      <figure class="gallery-card">
-        <img src="property-valuation.png"
-          alt="Property valuation training" loading="lazy">
-        <figcaption>
-          <h3>Valuation Training</h3>
-          <p>Land and building valuation learning.</p>
-        </figcaption>
-      </figure>
-
-      <figure class="gallery-card">
-        <img src="ai-analytics.png"
-          alt="AI and analytics learning" loading="lazy">
-        <figcaption>
-          <h3>AI & Analytics</h3>
-          <p>Practical data science and AI applications.</p>
-        </figcaption>
-      </figure>
-
-      <figure class="gallery-card">
-        <img src="esg-sustainability.png"
-          alt="ESG sustainability learning" loading="lazy">
-        <figcaption>
-          <h3>ESG & Sustainability</h3>
-          <p>Environmental and sustainability programmes.</p>
-        </figcaption>
-      </figure>
-
-    </div>
-
+<div class="section-heading">
+  <div class="eyebrow">
+    TRAINING & PROFESSIONAL DEVELOPMENT
   </div>
+
+  <h2>Training Programmes and Activities</h2>
+
+  <p>
+    Professional learning across valuation,
+    analytics, technology and sustainability.
+  </p>
+</div>
+
+<div class="gallery-grid">
+
+<figure class="gallery-card">
+  <img src="assets/images/property-valuation.png"
+       alt="Property valuation training" loading="lazy">
+
+  <figcaption>
+    <h3>Valuation Training</h3>
+    <p>Land and building valuation learning.</p>
+  </figcaption>
+</figure>
+
+<figure class="gallery-card">
+  <img src="assets/images/ai-analytics.png"
+       alt="AI and analytics learning" loading="lazy">
+
+  <figcaption>
+    <h3>AI & Analytics</h3>
+    <p>Practical data science and AI applications.</p>
+  </figcaption>
+</figure>
+
+<figure class="gallery-card">
+  <img src="assets/images/esg-sustainability.png"
+       alt="ESG sustainability learning" loading="lazy">
+
+  <figcaption>
+    <h3>ESG & Sustainability</h3>
+    <p>Environmental and sustainability programmes.</p>
+  </figcaption>
+</figure>
+
+</div>
+
+<!-- TRAINING FLYERS -->
+
+<div class="flyer-row">
+
+<a href="assets/Flyer%20(4).jpeg"
+   target="_blank" rel="noopener">
+  <img src="assets/Flyer%20(4).jpeg"
+       alt="PL Academy training flyer 1" loading="lazy">
+</a>
+
+<a href="assets/Flyer%20(5).jpeg"
+   target="_blank" rel="noopener">
+  <img src="assets/Flyer%20(5).jpeg"
+       alt="PL Academy training flyer 2" loading="lazy">
+</a>
+
+</div>
+
+</div>
 </section>
 
 <!-- CONTACT -->
 
 <section class="contact-section" id="contact">
-  <div class="container contact-layout">
+<div class="container contact-layout">
 
-    <div>
-      <div class="eyebrow">GET IN TOUCH</div>
+<div>
 
-      <h2>Plan Your Next Learning Programme</h2>
+<div class="eyebrow">GET IN TOUCH</div>
 
-      <p>
-        For professional courses, institutional workshops,
-        faculty development, technical training and
-        calculator-related enquiries, contact PL Academy.
-      </p>
+<h2>Plan Your Next Learning Programme</h2>
 
-      <div class="contact-detail">
-        <strong>WhatsApp</strong><br>
-        <a href="https://wa.me/917053618311"
-          target="_blank" rel="noopener">
-          +91 70536 18311
-        </a>
-      </div>
+<p>
+  For professional courses, institutional workshops,
+  faculty development, technical training and
+  calculator-related enquiries, contact PL Academy.
+</p>
 
-      <div class="contact-detail">
-        <strong>Training Areas</strong>
-        <p>
-          Valuation | Data Science | AI | Excel |
-          ESG | Environmental Engineering
-        </p>
-      </div>
+<div class="contact-detail">
+  <strong>WhatsApp</strong><br>
 
-    </div>
+  <a href="https://wa.me/917053618311"
+     target="_blank" rel="noopener">
+    +91 70536 18311
+  </a>
+</div>
 
-    <form class="contact-form" id="enquiryForm">
+<div class="contact-detail">
+  <strong>Training Areas</strong>
 
-      <h3>Send an Enquiry</h3>
+  <p>
+    Valuation | Data Science | AI | Excel |
+    ESG | Environmental Engineering
+  </p>
+</div>
 
-      <label for="name">Your Name *</label>
-      <input type="text" id="name" required
-        placeholder="Enter your name">
+</div>
 
-      <label for="email">Email Address</label>
-      <input type="email" id="email"
-        placeholder="Enter your email">
+<form class="contact-form" id="enquiryForm">
 
-      <label for="interest">Area of Interest *</label>
-      <select id="interest" required>
-        <option value="">Select a programme</option>
-        <option>Property Valuation</option>
-        <option>Excel & Calculators</option>
-        <option>Data Science & Analytics</option>
-        <option>Artificial Intelligence</option>
-        <option>ESG & Sustainability</option>
-        <option>Environmental Engineering</option>
-        <option>Fire & Safety</option>
-        <option>Institutional Workshop</option>
-        <option>Other</option>
-      </select>
+<h3>Send an Enquiry</h3>
 
-      <label for="message">Your Message *</label>
-      <textarea id="message" rows="4" required
-        placeholder="Tell us about your training requirements"></textarea>
+<label for="name">Your Name *</label>
+<input type="text" id="name" required
+       placeholder="Enter your name">
 
-      <button type="submit" class="btn btn-primary">
-        Continue to WhatsApp
-      </button>
+<label for="email">Email Address</label>
+<input type="email" id="email"
+       placeholder="Enter your email">
 
-      <p class="form-note">
-        Your enquiry will open in WhatsApp.
-        It will not be stored on this website.
-      </p>
+<label for="interest">Area of Interest *</label>
 
-    </form>
+<select id="interest" required>
+  <option value="">Select a programme</option>
+  <option>Property Valuation</option>
+  <option>Excel & Calculators</option>
+  <option>Data Science & Analytics</option>
+  <option>Artificial Intelligence</option>
+  <option>ESG & Sustainability</option>
+  <option>Environmental Engineering</option>
+  <option>Fire & Safety</option>
+  <option>Institutional Workshop</option>
+  <option>Other</option>
+</select>
 
-  </div>
+<label for="message">Your Message *</label>
+
+<textarea id="message" rows="4" required
+  placeholder="Tell us about your training requirements"></textarea>
+
+<button type="submit" class="btn btn-primary">
+  Continue to WhatsApp
+</button>
+
+<p class="form-note">
+  Your enquiry will open in WhatsApp.
+  It will not be stored on this website.
+</p>
+
+</form>
+
+</div>
 </section>
 
 </main>
@@ -1384,36 +1510,36 @@ footer a {
 <!-- FOOTER -->
 
 <footer>
-  <div class="container footer-inner">
+<div class="container footer-inner">
 
-    <div>
-      <strong>PL ACADEMY</strong>
-      <p>Professional Learning Academy</p>
-    </div>
+<div>
+  <strong>PL ACADEMY</strong>
+  <p>Professional Learning Academy</p>
+</div>
 
-    <p>
-      © <span id="year"></span> PL Academy.
-      All rights reserved.
-    </p>
+<p>
+  © <span id="year"></span> PL Academy.
+  All rights reserved.
+</p>
 
-    <a href="#home">Back to Top ↑</a>
+<a href="#home">Back to Top ↑</a>
 
-  </div>
+</div>
 </footer>
 
 <!-- WHATSAPP FLOATING BUTTON -->
 
 <a class="whatsapp-float"
-  href="https://wa.me/917053618311"
-  target="_blank"
-  rel="noopener"
-  aria-label="Contact PL Academy on WhatsApp">☏</a>
+   href="https://wa.me/917053618311"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact PL Academy on WhatsApp">☏</a>
 
 <!-- JAVASCRIPT -->
 
 <script>
 
-// Automatic copyright year
+// Copyright year
 document.getElementById("year").textContent =
   new Date().getFullYear();
 
@@ -1422,30 +1548,46 @@ const menuToggle = document.getElementById("menuToggle");
 const mainNav = document.getElementById("mainNav");
 
 menuToggle.addEventListener("click", function() {
+
   const isOpen = mainNav.classList.toggle("active");
+
   menuToggle.setAttribute("aria-expanded", isOpen);
   menuToggle.textContent = isOpen ? "✕" : "☰";
+
 });
 
-// Close navigation after clicking a menu link
+// Close menu after selecting a section
 document.querySelectorAll("#mainNav a").forEach(function(link) {
+
   link.addEventListener("click", function() {
+
     mainNav.classList.remove("active");
+
     menuToggle.setAttribute("aria-expanded", "false");
     menuToggle.textContent = "☰";
+
   });
+
 });
 
 // WhatsApp enquiry form
 document.getElementById("enquiryForm").addEventListener(
-  "submit", function(event) {
+  "submit",
+  function(event) {
 
     event.preventDefault();
 
-    const name = document.getElementById("name").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const interest = document.getElementById("interest").value;
-    const message = document.getElementById("message").value.trim();
+    const name =
+      document.getElementById("name").value.trim();
+
+    const email =
+      document.getElementById("email").value.trim();
+
+    const interest =
+      document.getElementById("interest").value;
+
+    const message =
+      document.getElementById("message").value.trim();
 
     if (!name || !interest || !message) {
       alert("Please complete all required fields.");
